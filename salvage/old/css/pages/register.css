@@ -1,0 +1,321 @@
+.register_left_column{
+	width:60%;
+	height:100px;
+	overflow:hidden;
+}
+
+.register_right_column{
+	height:1160px;
+	width:39%;
+	padding-top:55px;
+}
+
+.register_right_column fieldset{
+	width: 80%;
+}
+
+.register_right_column h3{
+	font-size: 24px;
+	margin-bottom: 20px;
+	color: #686868;
+}
+
+.register_first_name, .register_password{
+	float: left;
+	width: 46%;
+}
+
+.register_last_name, .register_password_repeat{
+	width: 46%;
+	float: right;
+}
+
+.register_gender_female{	
+	float: left;
+	width: 46%;
+	height: 22px;
+	cursor: pointer;
+	border: 1px solid #c3c3c3;
+	padding-left: 2%;
+	color: #878787;
+	padding-top: 7px;
+	position: relative;
+}
+
+.register_gender_male{
+	float: right;
+	width: 46%;
+	height: 22px;
+	border: 1px solid #c3c3c3;
+	padding-left: 2%;
+	cursor: pointer;
+	color: #878787;
+	padding-top: 7px;
+	position: relative;
+}
+
+.register_bubble{
+	background: url(../../images/main_sprite.png) -188px -278px;
+	width: 11px;
+	height: 11px;
+	position: absolute;
+	right: 9px;
+	top: 10px;
+}
+
+.register_gender_male.active .register_bubble, .register_gender_female.active .register_bubble{
+	background-position: -201px -278px !important;
+}
+
+.register_gender_female:hover, .register_gender_male:hover{background: #fff;}
+
+.register_gender_female.active{background: #ff468c; color: #ffffff; }
+.register_gender_male.active{background: #008aff; color: #ffffff; }
+
+.register_year .swm_select_button_text,
+.register_day .swm_select_button_text,
+.register_month .swm_select_button_text,
+.register_location .swm_select_button_text
+{
+	color:#757575;
+}
+
+.register_year{
+	margin-left: 2.5%;
+}
+
+.register_month{
+	margin-left: 2.5%;
+}
+
+.register_artwork_container{
+	margin-top: 14px;
+	height: 190px;
+	width: 100%;
+}
+
+.register_artwork_pic{
+	width: 42%;
+	height: 166px;
+	float: left;
+	position: relative;
+	overflow: hidden;
+}
+
+.register_artwork_pics{
+	height:97px;
+	overflow: hidden;
+	width: 104%;
+}
+
+.register_artwork_pic img{
+	width:100%;
+	position:absolute;
+}
+
+.register_artwork_column{
+	float: left;
+	height: 100%;
+	width: 55%;
+	position: relative;
+	margin-left: 3%;
+}
+
+.register_artwork_container label{margin-top:0px !important;}
+
+.register_artwork_pics img{
+	height: 41%;
+	width: 21%;
+	margin-right: 4%;
+	cursor: pointer;
+	margin-top: 4%;
+}
+
+.register_artwork_column p{
+	font-size: 14px !important;
+	margin-left: 2px !important;
+	margin-top: 14px !important;
+}
+
+.register_refresh_pics{float:right; margin-right:9px; cursor:pointer; margin-top: 10px;}
+.register_refresh_pics:hover{color:#000;text-decoration:underline;}
+.register_captcha{
+	height:125px;
+	border:1px solid #C2C2C2;
+	width:100%;
+}
+
+.register_captcha img{
+	border-bottom:1px solid #C2C2C2;
+	width: 100%;
+}
+
+.register_check_agreement, .register_check_newsletter{width:18px !important;}
+
+.register_submit{
+	background: url("../../images/register/create_account.png");
+	width: 119px;
+	height: 31px;
+	margin-left: 266px;
+	margin-top: 40px;
+	cursor: pointer;
+}
+
+.register_submit:hover{background: url("../../images/register/create_account_rollover.png");}
+.register_submit:active{background: url("../../images/register/create_account_touch_up.png"); cursor:pointer;}
+
+.register_terms a{color:#0245a0;}
+
+.register_terms{
+	margin-top: 8px;
+	margin-left: 9px;
+}
+
+.register_captcha input{
+	width: 60%;
+	margin-top: 6px;
+	margin-left: 10px;
+	height: 25px;
+}
+
+.register_captcha_refresh, .register_captcha_sound, .register_captcha_help{
+	background: url("../../images/register/refresh.png");
+	width: 20px;
+	height: 19px;
+	margin-right: 13px;
+	margin-top: 9px;
+	cursor: pointer;
+	float: right;
+}
+.register_captcha_refresh:hover{background: url("../../images/register/refresh_rollover.png");}
+.register_captcha_refresh:active{background: url("../../images/register/refresh.png");}
+
+.register_captcha_sound{
+	background: url("../../images/register/volume.png");
+	width: 22px !important;
+	height: 20px !important;
+}
+
+.register_captcha_help{
+	background: url("../../images/register/help.png");
+	width: 14px !important;
+	height: 20px !important;
+}
+
+.register_right_column fieldset p{
+	margin:4px 0px 13px 6px;
+	height:10px;
+	font-size:11px;
+	clear: both;
+}
+
+.register_right_column fieldset input{ 
+	color:#757575; 
+	z-index:99999999;
+	padding-left: 2%;
+}
+
+.reg_error, .reg_error_captcha{color:red !important;}
+.reg_ok{color:green;}
+
+.register_page_link_example{
+	position: relative;
+	color: #757575;
+	float: left;
+	margin-top: 8px;
+	margin-left: 2%;
+	width: 98%;
+}
+
+.register_page_link{
+	width: 100%;
+	border: 0px;
+	background: none;
+	position: absolute;
+	left: 167px;
+	top: 1px;
+}
+
+.register_page_link_container{
+	position: relative;
+	border: 1px solid #C4C4C4;
+	height: 29px;
+	overflow: hidden;
+	width: 100%;
+}
+
+.reg_psw_strenght{
+	width: 205px;
+	font-size: 11px;
+	float: right;
+	margin-right: 74px;
+	margin-top: 6px;
+	display: none;
+}
+
+.reg_psw_strenght div{
+	height: 13px;
+	border-radius: 3px;
+	background: -webkit-gradient(linear, left top, left bottom, from(#69FF69), to(#14AC38));
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#69FF69', endColorstr='#14AC38');
+	background-image: -o-linear-gradient(top, #69FF69, #14AC38);
+	background-image: -moz-linear-gradient(top, #69FF69, #14AC38);
+	padding: 2px 4px 2px 5px;
+	font-size: 9px;
+	color: white;
+	text-align: center;
+	text-shadow: 1px 1px 4px black;
+	letter-spacing: 4px;
+	margin-left: 4px;
+	width:3px;
+}
+
+.register_email, .register_nickname{
+	width: 98%;
+}
+
+.register_artwork_column .loading_icon{
+	position: absolute;
+	right: -27px;
+	display:none;
+}
+
+
+.register_select_filea{
+	background: -webkit-gradient(linear, left top, left bottom, from(#69FF69), to(#14AC38));
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#69FF69', endColorstr='#14AC38');
+	background-image: -o-linear-gradient(top, #69FF69, #14AC38);
+	background-image: -moz-linear-gradient(top, #69FF69, #14AC38);
+}
+
+.register_select_file{
+	position: relative;
+	height: 30px;
+	width: 100%;
+	border: 1px solid #C3C3C3;
+	overflow: hidden;
+}
+
+.register_upload_browse{
+	text-align:left !important;
+	margin-left:10px;
+	z-index:99999;
+	color:#757575;
+}
+
+.register_submit_errors{
+	height: 98px;
+	width: 256px;
+	float: left;
+}
+
+.register_submit_errors p{
+	height: auto !important;
+	margin: 0px 0px 2px 0px !important;
+	color: #E40000;
+}
+
+/* This rule indicates that css has been applied */
+.dummy_register{
+	display: none;
+}

@@ -1,0 +1,237 @@
+#image {
+    margin-top:31px;
+    color:#848484;
+}
+#image #image-left {
+    width:636px;
+    min-height: 100px;
+    margin-bottom:20px;
+    display: inline-block;
+    vertical-align: top;
+
+}
+#image #image-right {
+    display: inline-block;
+    vertical-align: top;
+    margin-left:14px;
+    width:299px;
+}
+#image #image-left .video {
+
+}
+
+#image #image-left .info {
+    margin-top:12px;
+    border-bottom:1px solid #e0e0e0;
+    padding-bottom: 25px;
+}
+#image #image-left .info .title {
+    font-size:21px;
+    color:#484848;
+    display:inline-block;
+    vertical-align: top;
+}
+#image #image-left .info .counter {
+    font-size:14px;
+    margin-left:4px;
+    padding-top:7px;
+    margin-right:25px;
+    width:150px;
+    display:inline-block;
+    vertical-align: top;
+}
+#image #image-left .info .shares {
+    width:200px;
+    text-align: right;
+    font-size:21px;
+    color:#484848;
+    display:inline-block;
+    vertical-align: top;
+    float: right;
+}
+#image #image-left .info .upload-date {
+    background:url('images/world-icon.png') right center no-repeat;
+    font-size:14px;
+    display:inline-block;
+    vertical-align: top;
+    margin-right: 178px;
+    padding-right:19px;
+}
+#image #image-left .info .likes, #image #image-left .info .dislikes, #image #image-left .info .comments {
+    display:inline-block;
+    vertical-align: top;
+    margin-left:9px;
+    padding-top: 4px;   
+}
+#image #image-left .info .desc {
+    font-size: 12px;
+    margin-top:14px;
+    display: block;
+}
+#image #image-left .info .author-info {
+    margin-top:23px;
+}
+#image #image-left .info .author-info img {
+    position:absolute;
+}
+#image #image-left .info .author-info * {
+    display: inline-block;
+    vertical-align: top;
+
+}
+
+#image #image-left .info .author-info .username {
+    font-size: 18px;
+    width:500px;
+    margin-top:3px;
+    margin-left:52px;
+}
+#image #image-left .info .author-info .followers {
+    margin-left:52px;
+}
+#image #image-left .info .author-info .videos,
+#image #image-left .info .author-info .images,
+#image #image-left .info .author-info .tracks {
+    margin-left: 8px;
+}
+.author-info .follow {
+    background: url('images/follow.png') 14px center no-repeat;
+    padding-left: 30px;
+    width:84px;
+    position:absolute;
+    margin-top: -15px;
+    margin-left:15px;
+}
+#image #image-left .info .author-info .edit {
+    margin-left:210px;
+    margin-top: -15px;
+}
+#image #image-left .related {
+    margin-bottom: 17px;
+}
+
+#image #image-left .related .post{
+    border-bottom:1px solid #e0e0e0;
+    padding-top: 16px;
+    padding-bottom: 9px;
+}
+#image #image-left .post:hover {
+    background: #f3f3f3;
+}
+#image #image-left .related .post img{
+    display: inline-block;
+}
+#image #image-left .related .post .meta {
+    display: inline-block;
+    vertical-align: top;
+    color:#848484;
+    line-height: 19px;
+    margin-left: 8px;
+}
+#image #image-left .related .post .meta .title{
+    font-size:14px;
+    color:#696969;
+    display: inline-block;
+    vertical-align: top;
+    width:474px;
+}
+#image #image-left .related .post .meta .relatet_string{
+    display: inline-block;
+    vertical-align: top;
+    padding-top: 3px;
+}
+#image .show_more {
+    width:132px;
+    text-align: left;
+    padding-left: 17px;
+    border-radius: 3px;
+    -webkit-border-radius:3px;
+    -moz-border-radius:3px;
+}
+#image #image-right .buttons {
+    border-bottom:1px solid #e0e0e0;
+    padding-bottom: 15px;
+    width:100%;
+}
+.buttons .like{
+    background: url('images/like.png') 12px center no-repeat;
+    padding-left: 15px;
+     vertical-align: top;
+}
+.buttons .dislike{
+    background: url('images/dislike.png') center center no-repeat;
+    width:40px;
+    margin-left: -4px;
+    border-left:0;
+     vertical-align: top;
+}
+.buttons .share {
+    background: url('images/share.png') 12px center no-repeat;
+    padding-left: 31px; 
+    width:82px;
+    margin-left:5px;
+     vertical-align: top;
+}
+.buttons .arrow{
+    margin-left:5px;
+    background: url('images/down_arrow.png') center center no-repeat;
+    width:40px;
+     vertical-align: top;
+}
+#image #image-right .comment {
+    padding-top: 14px;
+}
+#image #image-right .comment img{
+    display: inline-block;
+}
+#image #image-right .comment input{
+    display: inline-block;
+    vertical-align: top;
+    height:25px;
+    color:#808080;
+    width: 238px;
+    border:1px solid #C7C7C7;
+    padding-left: 10px;
+    margin-left: 5px;
+}
+#image #image-right .comments {
+    margin-top: 18px;
+    margin-left:6px;
+}
+#image #image-right .comments img {
+    display: inline-block;
+}
+#image #image-right .comments .meta {
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 11px;
+    line-height: 18px;
+    width:238px;
+}
+#image #image-right .comments .entry {
+    margin-bottom: 18px;
+}
+#image #image-right .comments .entry:hover {
+    background: url('images/close.png') right top no-repeat;
+}
+#image #image-right .comments .meta .username{
+    font-size: 14px;
+    color:#484848;
+    display: inline-block;
+}
+#image #image-right .comments .meta .time{
+    display: inline-block;
+    vertical-align: top;
+}
+#image #image-right .comments .meta .like{
+    display: inline-block;
+    vertical-align: top;
+    width:70px;
+}
+#image #image-right .comments .meta .dislike{
+    display: inline-block;
+    vertical-align: top;
+}
+#image #image-right #comments_count, #image #image-right #show_all {
+    margin-top:10px;
+}

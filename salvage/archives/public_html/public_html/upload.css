@@ -1,0 +1,505 @@
+/* 
+    Document   : upload
+    Created on : 2013-04-06, 16.56.19
+    Author     : Andrewsz
+    Description:
+        Purpose of the stylesheet follows.
+*/
+
+#upload-step1 {
+    margin-top:90px;
+    background: url('images/upload/upload_sign.png') center 0 no-repeat;
+    text-align: center;
+    padding-top: 115px;
+}
+#upload-step2 {
+    margin-top: 90px;
+    text-align: center;
+}
+#upload-step3 {
+    margin-top: 31px;
+
+}
+#upload-step1 p#select_string, #upload-step2 p#select_string {
+    color:#484848;
+    font-size:18px;
+    margin-bottom: 10px;
+
+}
+#upload-step1 p#important_string {
+    color:#848484;
+    margin-top: 10px;
+    font-size: 14px;
+}
+div.upload-selectBox {
+    background: #EFEFEF;
+    border:0;
+    margin-top:15px;
+    position:relative;
+    display:inline-block;
+    cursor:default;
+    text-align:left;
+    height:40px;    
+    clear:both;
+    width:257px;
+    color:#888;
+}
+span.selected {
+    width:205px;
+    padding: 5px;
+    border-right:none;
+    background: #EFEFEF;
+    overflow:hidden;
+
+}
+.mCSB_container {
+    margin:0;
+}
+.upload-button {
+    margin-top:25px;
+}
+span.selectArrow {
+    width:39px;
+    text-align:center;
+    font-size:20px;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-left: 3px solid #FFFFFF;
+    background: url("images/upload/upload_arrow.png") #EFEFEF center center no-repeat;
+}
+
+span.selectArrow,span.selected {
+    position:relative;
+    float:left;
+    height:40px;
+    z-index:1;
+}
+
+div.selectOptions {
+    margin-top:10px;
+    position:absolute;
+    border:#c7c7c7 1px solid;
+    border-radius:5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius:5px;
+    top:50px;
+    left:0;
+    width:257px;
+    overflow:hidden;
+    background: #FFF;
+    padding-top:0px;
+    display:none;
+    border-right: 1px #EFEFEF solid;
+    height:150px;
+}
+
+span.selectOption {
+    display:block;
+    height:40px;
+    padding:5px;
+}
+
+span.selectOption:hover {
+    color:#f6f6f6;
+    background:#EFEFEF;         
+}     
+span.selected span.text, span.selectOption span.text {
+    padding-left: 45px;
+    padding-top: 12px;  
+    display:block;
+    color:#808080;
+}
+#upload-step3 .header {
+    height:142px;
+    border-bottom:1px solid #e0e0e0;
+    width:604px;
+    margin-bottom: 14px;
+}
+
+#upload-step3 .header img.video,#upload-step3 .header img.song,#upload-step3 .header img.image{
+    height:119px;
+    width:119px;
+    float:left;
+    margin-right: 19px;
+}
+#upload-step3 .header .title {
+    color:#484848;
+    font-size:24px;
+}
+#upload-step3 .header .url {
+    margin-top: 1px;
+    color:#a8a8a8;
+}
+#upload-step3 .header .upload {
+    color:#a8a8a8;
+    margin-top: 22px;
+}
+#upload-step3 .header .upload_bar {
+    margin-top:8px;
+}
+#upload-step3 .header .time_left{
+    width:495px;
+    text-align: right;
+    margin-top: 6px;
+    color:#a8a8a8;
+}
+#upload-step3 .menu {
+    margin-bottom: 15px;
+}
+#upload-step3 .menu a {
+    margin-left: 5px;
+    margin-right: 11px;
+    text-decoration: none;
+    color:#a8a8a8;
+}
+#upload-step3 .menu a:hover, #upload-step3 .menu a.active {
+    text-decoration:underline;
+
+}
+#upload-step3 .meta {
+    padding-bottom: 23px;
+
+    width:374px;
+    margin-bottom: 22px;
+}
+#upload-step3 .meta input[type=text] {
+    width:354px;
+    color:#838383;
+    display:block;
+    padding-left:10px;
+    padding-right: 10px;
+    border:1px #c2c2c2 solid;
+    margin-bottom:11px;
+    height:24px;
+    font-size:12px;
+
+}
+#upload-step3 .meta textarea {
+    width:354px;
+    color:#838383;
+    display:block;
+    padding: 8px 10px;
+    border:1px #c2c2c2 solid;
+    min-height: 92px;
+    margin-bottom:10px;
+}
+#upload-step3 .meta #keywords {
+    width:374px;
+    color:#838383;
+    display:block;
+    border:1px #c2c2c2 solid;
+    margin-bottom:11px;
+    min-height:24px;
+    font-size:12px;
+    overflow: auto;
+
+}
+#upload-step3 .meta #keywords span {
+    color:#FFF;
+    display:block;
+    float:left;
+    height:17px;
+    border:1px solid #6898b4;
+    border-radius:5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    margin-left:2px;
+    margin-top:2px;
+    background:url('images/upload/cross.png')  #8ba8d9 95% center no-repeat;
+    padding: 1px 18px 0 8px;
+
+}
+#upload-step3 .meta #search {
+    width:344px;
+    color:#838383;
+    display:block;
+    border:1px #c2c2c2 solid;
+    margin-bottom:11px;
+    min-height:24px;
+    font-size:12px;
+    background:url('images/upload/search_field.png') 97% center no-repeat;
+    padding-right: 30px;
+    overflow: auto;
+}
+#upload-step3 .meta #search span {
+    color:#FFF;
+    display:block;
+    float:left;
+    height:18px;
+    border:1px solid #6898b4;
+    border-radius:5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    margin-left:2px;
+    margin-top:2px;
+    background:url('images/upload/cross.png')  #8ba8d9 95% center no-repeat;
+    padding: 0 18px 0 8px;
+    margin-bottom:2px;
+}
+#upload-step3 .additional input.autocmpl {
+    height:24px;
+    border:1px #c2c2c2 solid;
+    border-right:0;
+    padding-left:10px;
+    padding-right: 10px;
+    color:#838383;
+    display: inline-block;
+    vertical-align: top;
+    outline:none;
+    width:98px;
+
+}
+#upload-step3 .additional input.autocomple-peoples {
+    width:172px;
+}
+#upload-step3 .additional .globe {
+    background: url('images/upload/globe.png') left center no-repeat;
+    vertical-align: top;
+    width:34px;
+    height:26px;
+    border:1px #c2c2c2 solid;
+    border-left:0;
+    display:inline-block;
+    cursor:pointer;
+    margin-left:-4px;
+    color:#838383;
+    margin-right:10px;
+}
+#upload-step3  .options {
+    position:absolute;
+    border:1px solid #c2c2c2;
+    border-radius:3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius:3px;
+    height:150px;
+    display:none;
+    z-index: 9999;
+    background: #FFF;
+}
+#upload-step3 .select {
+    background: url('images/upload/select_arrow.png') right center no-repeat;
+    padding-right: 27px;
+    height:24px;
+    border:1px #c2c2c2 solid;
+    text-align: center;
+    color:#838383;
+    display: inline-block;
+    vertical-align: top;
+    cursor:pointer;
+}
+
+#upload-step3 .select .options {
+    margin-top:9px;
+    margin-left:-1px;
+
+}
+#upload-step3 .additional {
+    margin-bottom:80px;
+}
+#upload-step3 .additional .upload-options {
+    margin-top:33px;
+    width:120px;
+}
+#upload-step3 .select span.value {
+    padding-top:4px;
+    display:block;
+}
+#upload-step3  .options span{
+    display:block;
+    font-size:12px;
+    height:20px;
+    padding-left: 10px;
+    text-align: left;
+    padding-right:10px;
+    padding-bottom: 3px;
+    padding-top: 3px;
+
+}
+#upload-step3  .options span:hover{
+    background:#EFEFEF;
+}
+.settings_name {
+    padding-left: 3px;
+    padding-top: 5px;
+    display: inline-block;
+    width: 90px;
+    color:#838383;
+    vertical-align: top;
+}
+.settings_line {
+    margin-bottom: 12px;
+}
+#upload-step3 .meta .settings_label {
+    width:127px;
+    color:#838383;
+    display:inline-block;
+    border:1px #c2c2c2 solid;
+    min-height:24px;
+    font-size:12px;
+    background:url('images/upload/search_field.png') 97% center no-repeat;
+    padding-right: 30px;
+    overflow: auto;
+}
+#upload-step3 .meta .settings_label span {
+    color:#FFF;
+    display:block;
+    float:left;
+    height:18px;
+    border:1px solid #6898b4;
+    border-radius:5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    margin-left:2px;
+    margin-top:2px;
+    background:url('images/upload/cross.png')  #8ba8d9 95% center no-repeat;
+    padding: 0 18px 0 8px;
+    margin-bottom:2px;
+}
+#upload-step3 .meta input[type=text].settings_input {
+    width:138px;
+    display: inline-block;
+    margin-bottom: 0;
+    padding-left: 9px;
+}
+#upload-step3 .meta  .select{
+    text-align: left;
+}
+#upload-step3 .meta  .select span.value{
+    margin-left:9px;
+}
+#upload-step3 .meta .conn {
+
+}
+#upload-step3 .meta .conn .left {
+    display:inline-block;
+    width:227px;
+}
+#upload-step3 .meta .conn .left textarea {
+    font-family:Tahoma;
+    width:192px;
+    height:42px;
+    padding: 9px 11px;
+    min-height:10px;
+    color:#a7a7a7;
+    font-size:12px;
+    border:1px solid #d3d3d3;
+    overflow: hidden;
+}
+#upload-step3 .meta .conn .left input[type=text] {
+    width:194px;
+}
+#upload-step3 .meta .conn .right {
+    display: inline-block;
+    margin-left:4px;
+    vertical-align: top;
+}
+#upload-step3 .meta .conn .right .line {
+    margin-bottom: 9px;
+    color:#a6a6a6;
+}
+#upload-step3 .meta .conn .right .line img {
+    display: inline-block;
+    margin-right: 5px;
+    vertical-align: top;
+}
+#upload-step3 .meta .conn .right .line div.social_title {
+    display: inline-block;
+    width:50px;
+    margin-right:4px;
+    vertical-align: top;
+    padding-top: 3px;
+}
+#upload-step3 .meta .conn .right .line div.social_cross,
+#upload-step3 .meta .conn .right .line div.social_connect{
+    display: inline-block;
+    vertical-align: top;
+    width:64px;
+    height:19px;
+}
+#upload-step3 .meta .conn .right .line div.social_cross {
+    background: url('images/upload/cross.png') 8px center no-repeat;
+    height:21px;
+}
+#upload-step3 .meta .conn .right .line div.social_connect {
+    border:1px solid #d3d3d3;
+    text-align: center;
+}
+#upload-step3 .meta .conn .right .line div.social_connect span {
+    padding-top:1px;
+    padding-bottom: 2px;
+    display:block
+}
+#upload-step3 .meta .conn .left .second_area {
+    color:#969696;
+    border:1px solid #c2c2c2;
+    font-family:Tahoma;
+}
+#upload-step3 .upload_footer {
+
+    margin-bottom: 82px;
+    text-align: right;
+    width:604px;
+}
+#upload-step3 .upload_footer input.cancel{
+    border:0;
+    margin-right:5px;
+}
+/**********************************
+*           MONETIZATION          *
+**********************************/
+#upload-step3 .monetization {
+    width:500px;
+}
+.monetization_content .left_mon {
+    display: inline-block;
+    width:275px;
+    vertical-align: top;
+}
+.monetization_content .right_mon {
+    display: inline-block;
+    width: 216px;
+    vertical-align: top;
+}
+.monetization_content .right_mon .txt, .monetization_content .left_mon .txt {
+    color:#848484;
+}
+.monetization_content .monet_line{
+    height: 26px;
+    color:#9f9f9f;
+    margin-bottom:11px;
+}
+#upload-step3 .meta .monetization_content .monet_line input[type=text] {
+    width:214px;
+}
+#upload-step3 .meta .monetization_content textarea{
+    height:94;
+    margin-bottom: 0;
+    width:214px;
+}
+.monetization_content .monet_line .select_box{
+    display: inline-block;
+    margin-right:6px;
+    border:1px solid #c2c2c2;
+    margin-top: 5px;
+    width:11px;
+    vertical-align: top;
+    height:11px;
+}
+.monetization_content  .monet_line .box_selected, .monetization_content  .monet_line .select_box:hover{
+    background: url('images/upload/selected.png') center center no-repeat;
+}
+.monetization_content .monet_line .select_box_name {
+    vertical-align: top;
+    display: inline-block;
+    margin-top: 4px;
+    color:#838383;
+
+}
+.border-bottom {
+    border-bottom:1px solid #b1b1b1;
+}

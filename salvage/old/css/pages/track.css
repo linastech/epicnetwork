@@ -1,0 +1,468 @@
+.vmusic_header{
+	margin-top:20px;
+	margin-left:20px;
+}
+
+.vmusic_cover{
+	display:inline-block;
+	width:17%;
+}
+
+.vmusic_cover_wrapper{
+	position:relative;
+	margin-bottom:10px;
+	height:225px;
+	overflow:hidden;
+}
+
+.vmusic_cover_wrapper img{
+	position:absolute;
+	width:100%;
+	top:0px;
+	left:0px;
+}
+
+.vmusic_track{
+	display:inline-block;
+	vertical-align:top;
+	margin-top:10px;
+	margin-left:10px;
+	width:80%;
+	position:relative;
+}
+
+.vmusic_rank{
+	line-height:25px;
+	float: left;
+}
+
+.vmusic_track_container{
+	width:100%;
+	height:123px;
+	margin-bottom:10px;
+	position:relative;
+	clear: both;
+}
+
+.vmusic_progress_navigate{
+	position:absolute;
+	left:0px;
+	top:0px;
+	width:100%;
+	height:100%;
+}
+
+.vmusic_play, .vmusic_pause{
+	position: absolute;
+	z-index: 99999;
+	top: 86% !important;
+	margin-top: -10px;
+	left: 20px;
+}
+
+.vmusic_progress{
+	position:absolute;
+	left:0px;
+	top:0px;
+	height:100%;
+	background:url(../../images/progress_pointer.png);
+	width:3px;
+}
+
+.vmusic_progress_time{
+	background: #333;
+	color: white;
+	text-align: center;
+	padding: 2px 7px 2px 7px;
+	position: relative;
+	width: 25px;
+	left: 3px;
+	top: 1px;
+}
+
+.vmusic_dislike{
+	background: url(../../images/main_sprite.png) -564px -293px;
+	width: 81px;
+	height: 30px;
+	cursor: pointer;
+	margin-right: 5px;
+}
+
+.vmusic_dislike:hover{background-position:  -564px -355px;}
+.vmusic_dislike.active, .vmusic_dislike:active{background-position: -564px -324px;}
+
+.vmusic_like{
+	background: url(../../images/main_sprite.png) -492px -293px;
+	width: 70px;
+	height: 30px;
+	cursor: pointer;
+	margin-right: 5px;
+}
+
+.vmusic_like:hover{background-position: -492px -324px;}
+.vmusic_like.active, .vmusic_like:active{background-position: -492px -354px;}
+
+.vmusic_fav{
+	background: url(../../images/main_sprite.png) -492px -263px;
+	width: 96px;
+	height: 30px;
+	cursor: pointer;
+	margin-right: 5px;
+}
+
+.vmusic_fav:hover{background-position: -589px -263px;}
+.vmusic_fav:active, .vmusic_fav.active{background-position: -509px -233px;}
+
+.vmusic_download{
+	background: url(../../images/main_sprite.png) -646px -355px;
+	width: 100px;
+	height: 30px;
+	cursor: pointer;
+	margin-right: 5px;
+}
+
+.vmusic_download:hover{background-position: -646px -324px;}
+.vmusic_download:active{background-position: -646px -293px;}
+
+.vmusic_mix{
+	background: url(../../images/main_sprite.png) -636px -172px;
+	width: 73px;
+	height: 29px;
+	cursor: pointer;
+	margin-right: 5px;
+}
+
+.vmusic_mix:hover{background-position: -711px -171px;}
+.vmusic_mix:active{background-position: -670px -141px;}
+
+
+.vmusic_follow{
+	background: url(../../images/main_sprite.png) -620px -108px;
+	width: 68px;
+	height: 30px;
+	cursor: pointer;
+	margin-right: 5px;
+}
+
+.vmusic_follow:hover{background-position: -690px -108px;}
+
+.meme_report{
+	background: url(../../images/main_sprite.png) -718px -77px;
+	width: 60px;
+	height: 29px;
+	cursor: pointer;
+	margin-right: 5px;
+}
+
+.meme_report:hover{background-position: -622px -45px;}
+.meme_report:active{background-position: -685px -45px;}
+
+
+.meme_footer_right h3{
+	clear: both;
+	text-align: right;
+	position: relative;
+	top: 10px;
+	margin-bottom:15px;
+}
+
+.meme_footer_right p{
+	margin-bottom:4px;
+	color:#242424;
+}
+
+.meme_share:hover{background-position: -187px -335px;}
+.meme_share:active{background-position: -233px -335px;}
+
+.vmusic_stats_container{
+	position:absolute;
+	right:0px;
+	bottom:-80px;
+	text-align:right;
+}
+
+.vmusic_stats_container p{
+	margin-top:5px;
+}
+
+.vmusic_footer{
+	margin-top:10px;
+	width:80%;
+}
+
+.vmusic_input{
+	margin-bottom:10px;
+	margin-top:10px;
+	width:45%;
+}
+
+/*right column*/
+.music_cright_container{
+	width: 26%;
+	margin-top: -20px;
+	margin-bottom: 10px;
+	margin-left: 0.5%;
+}
+
+.music_adv{
+	width:100%;
+	height:250px;
+	background:#ebebeb;
+	border:1px dashed #CACACA;
+	position:relative;
+}
+
+.music_adv_title{
+	position:absolute;
+	width:100%;
+	text-align:center;
+	top:50%;
+	margin-top:-13px;
+	color:#757575;
+	font-size:14px;
+}
+
+.music_cright_list{
+	
+}
+
+.music_cright_list li{
+	overflow:hidden;
+	margin-top:10px;	
+}
+
+.music_cright_header{
+	overflow:hidden;
+}
+
+.music_cright_picture{
+	float: left;
+	border: 1px solid #CBCBCB;
+	height: 25px;
+	width: 25px;
+	padding: 4px 4px 4px 4px;
+}
+
+.music_cright_time{
+	float:right;
+	margin-right: 10px;
+	color:#797979;
+}
+
+.music_cright_action{
+	color:#797979;
+}
+
+.music_cright_htitle{
+	margin-top: 10px;
+	float: right;
+	width: 256px;
+}
+
+.music_cright_picture img{
+	height: 25px;
+	width: 25px;
+}
+
+.music_cright_content{
+	margin-top:8px;
+}
+
+.music_cright_profile, .music_cright_profile img{
+	height:70px;
+	width:70px;
+	float:left;
+}
+
+.music_cright_profile{
+	margin-right:10px;
+}
+
+.music_cright_content_artist{
+	float: left;
+	font-weight: 700;
+	width: 189px;
+	margin-right: 31px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.music_cright_content_info{
+	margin-top:3px;
+	color:#797979;
+}
+
+.vmusic_tools{
+	float: right;
+}
+
+.vmusic_tools_info{
+	font-size: 12px;
+	font-weight: bold;
+	margin-right: 5px;
+	display: -moz-inline-stack;
+	display: inline-block;
+	zoom: 1;
+	vertical-align: top;
+	position: relative;
+	bottom: 1px;
+}
+
+.vmusic_tools_comment{
+	width: 15px;
+	height: 14px;
+	background: url("../../images/main_sprite.png") -728px -386px;
+	margin-right: 10px;
+}
+
+.vmusic_tools_comment:hover{background-position: -748px -386px;}
+.vmusic_tools_comment:active{background-position: -768px -386px;}
+
+.vmusic_tools_replay{
+	width: 16px;
+	height: 14px;
+	background: url("../../images/main_sprite.png") -751px -368px;
+	margin-right: 10px;
+}
+
+.vmusic_tools_replay:hover{background-position: -775px -368px;}
+.vmusic_tools_replay:active{background-position: -752px -351px;}
+
+.vmusic_tools_volume{
+	width: 16px;
+	height: 13px;
+	background: url("../../images/main_sprite.png") -727px -401px;
+	margin-right: 10px;
+	position: relative;
+}
+
+.vmusic_tools_volume_container{
+	position: relative;
+	width: 26px;
+	height: 74px;
+	top: 9px;
+	background-color: gainsboro;
+	border: 1px solid #BEBEBE;
+	left: -5px;
+	z-index: 999;
+	cursor: default;
+	display: none;
+}
+
+.vmusic_tools_volume_bar_slider a{
+	background-color: #414141;
+	width: 15px;
+	height: 12px;
+	margin-left: -1.5px;
+	cursor: pointer;
+	position: absolute;
+	display: block;
+	margin-bottom: -5px;
+	z-index: 1;
+}
+
+.vmusic_tools_volume_wrapper{
+	display: -moz-inline-stack;
+	display: inline-block;
+	zoom: 1;
+	vertical-align: top;
+	height: 15px;
+	width: 21px;
+}
+
+.vmusic_tools_volume_bar_slider{
+	width: 10px;
+	height: 51px;
+	margin: auto;
+	margin-top: 12px;
+	position: relative;
+	z-index: 1;
+}
+
+.vmusic_tools_volume_bar{
+	width: 5px;
+	height: 62px;
+	position: absolute;
+	background-color: #6F6F6F;
+	top: 6px;
+	left: 11px;
+}
+
+.vmusic_tools_volume:hover{background-position: -747px -401px;}
+.vmusic_tools_volume:active{background-position:  -768px -401px;}
+
+/* Comments */
+.vmusic_write_comment{
+	width: 43%;
+	margin-top: 20px;
+	overflow: hidden;
+	padding-left: 2px;
+}
+
+.track_clear{
+	border-top: 1px solid #CACACA;
+	height: 1px;
+	clear: both;
+	margin-left: -20px;
+	width: 54%;
+}
+
+.tracks_comments_container{
+	clear: both;
+	width: 70.5%;
+	padding-top: 15px;
+	position: relative;
+	margin-left: 1.6%;
+}
+
+.tracks_comments_container .comments_list{
+	min-height: 80px;
+	position:relative;
+	left:0px;
+}
+
+.comments_list img{
+	width: 40px;
+	height: 40px;
+	display:inline-block;
+}
+
+.tracks_comments_container .comments_username{
+	color:#484848;
+	font-weight:700;
+}
+
+.tracks_comments_container .comment_content{
+	display:inline-block;
+	vertical-align:top;
+	margin-left:5px;
+	margin-top:5px;
+	margin-bottom: 40px;
+	width: 85%;
+}
+
+.tracks_comments_container .comment_content time{ margin-left: 17px; }
+.tracks_comments_container .comment_content p{ margin-top: 5px; color:#585858; }
+
+.tracks_comments_container .comments_tools {
+	margin-top: 9px; 
+	display:none;
+	position: absolute;
+	bottom: 17px;
+}
+
+.tracks_comments_container .comments_tools span{ color:#757575; }
+
+.tracks_comments_container .comments_tools a{
+	color:#757575; 
+	margin-right: 15px;
+}
+
+.tracks_comments_container .comments_list:hover .comments_tools{display:block;}
+
+
+/* This rule indicates that css has been applied */
+.dummy_track{
+	display: none;
+}

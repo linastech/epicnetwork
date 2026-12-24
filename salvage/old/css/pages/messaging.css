@@ -1,0 +1,147 @@
+.messaging_header{
+	width: 73%;
+	margin-top: 25px;
+	margin-left: 2%;
+	margin-right: 5px;
+	position: relative;
+}
+
+.messaging_header a{
+	margin-top: 8px;
+	font-size: 12px;
+	margin-left: 20px;
+}
+
+.messaging_inbox.inbox, .messaging_inbox:hover{text-decoration: underline;}
+.messaging_sent.sent, .messaging_sent:hover{text-decoration: underline;}
+.messaging_deleted.deleted, .messaging_deleted:hover{text-decoration: underline;}
+
+.messaging_list{
+	width: 75%;
+	overflow: hidden;
+	margin-top:30px;
+}
+
+.messaging_list li{
+	height: 52px;
+	display: block;
+	width: 100%;
+	padding-left: 3%;
+	padding-right: 5%;
+	border-bottom: 1px solid lightGrey;
+	box-sizing: border-box;
+}
+
+.messaging_list li.active{
+	background: #ececec;
+}
+
+.messaging_list_content{
+	width: 80%;
+	float: left;
+	margin-top: 10px;
+}
+
+.messaging_list_title a{
+	font-weight: bold;
+	color: #484848;
+	font-size: 12px;
+}
+
+.messaging_list_message{
+	margin-top: 5px;
+	color: #757575;
+	font-size: 12px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 13px;
+	white-space: nowrap;
+}
+
+.messaging_list_time{
+	float: right;
+	width: 20%;
+	text-align: right;
+	margin-top: 28px;
+	color: #757575;
+	font-size: 12px;
+}
+
+.messaging_search_input{
+	width: 97%;
+	color: #888787;
+	font-size: 12px;
+	border: 1px solid #C4C4C4;
+	border-right: 0px;
+	background: #F3F3F3;
+	padding: 0px 0px 0px 2%;
+	position: absolute;
+	height: 25px;
+}
+
+.messaging_search_button{
+	height: 27px;
+	width: 29px;
+	background: url("../../images/main_sprite.png") -222px -70px;
+	cursor: pointer;
+	border: 1px solid #C4C4C4;
+	border-left: 0px;
+	position: absolute;
+	right: 0px;
+	background-color: #F3F3F3;
+}
+
+.messaging_search{
+	position: absolute;
+	width: 30%;
+	vertical-align: top;
+	top: 5px;
+	right: 20px;
+}
+
+.messaging_pagination{
+	text-align: right;
+	width: 75%;
+	margin-top: 30px;
+}
+
+.messaging_pagination_pages{
+	padding-top: 7px;
+	padding-right: 20px;
+	color: #484848;
+}
+
+.messaging_pagination_prev{
+	width: 34px;
+	height: 26px;
+	background: url("../../images/main_sprite.png") -1px -113px;
+}
+
+.messaging_pagination_prev:hover{
+	background: url("../../images/main_sprite.png") -79px -113px;
+}
+
+.messaging_pagination_prev:active{
+	background: url("../../images/main_sprite.png") -40px -113px;
+}
+
+.messaging_pagination_next{
+	width: 34px;
+	height: 26px;
+	background: url("../../images/main_sprite.png") -120px -113px;
+	margin-left: -1px;
+}
+
+.messaging_pagination_next:hover{
+	background: url("../../images/main_sprite.png") -200px -113px;
+}
+
+.messaging_pagination_next:active{
+	background: url("../../images/main_sprite.png") -160px -113px;
+}
+
+
+/* This rule indicates that css has been applied */
+.dummy_messaging{
+	display: none;
+}

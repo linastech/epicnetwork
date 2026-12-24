@@ -1,0 +1,499 @@
+.memes_header_menu_container{
+	width: 105px;
+	height: 37px;
+	position: absolute;
+	left: 30px;
+	top: 102px;
+	background: url(../../images/home_dropwdown_menu.png) 0px 0px;
+	z-index: 999;
+	cursor: pointer;
+}
+
+.memes_header_menu_container:hover{
+	background-position: 0px -76px;
+}
+
+.memes_header_menu_container:active, .memes_header_menu_container.active{
+	background-position: 0px -38px
+}
+
+.memes_header_menu_title{
+	width: 100%;
+	height: 37px;
+	color: white;
+	text-align: left;
+	padding-left: 11px;
+	padding-bottom: 1px;
+}
+
+.memes_header_menu_title div{
+	width: 77px;	
+}
+
+.memes_header_menu_list{
+	position: absolute;
+	top: 34px;
+	background: #505050;
+	border: 1px solid #3d3d3d;
+	width: 98%;
+	left: 0px;
+	display: none;
+}
+
+.memes_header_menu_list li{
+	color: white;
+	font-size: 10px;
+	padding-left: 11px;
+	padding-top: 3px;
+	padding-bottom: 3px;
+}
+
+.memes_header_menu_list li:hover{
+	background: #3665FF;
+	cursor: pointer;
+}
+
+/*content header*/
+.cleft_memes_container{
+	width: 74%;
+	margin-top: 30px;
+}
+
+.cleft_memes_header h4{
+	display: block;
+	clear: both;
+	margin: 40px 0px 40px 0px;
+	float: left;
+	font-size: 15px;
+}
+
+.cleft_memes_header{
+	padding-left: 20px; 
+	position:relative;
+	height: 123px;
+}
+
+.cleft_memes_header h3{float:left;}
+.cleft_memes_header a{
+	float:left;
+	margin-top:8px;
+	margin-left:30px;
+}
+
+.cleft_memes_header a:hover{
+	text-decoration:underline;
+}
+
+
+.cleft_memes_search{
+	width: 39%;
+	position: absolute;
+	right: 0px;
+	top: 0px;
+	height: 25px;
+}
+
+.cleft_memes_search_input{
+	width: 97%;
+	color: #888787;
+	font-size: 12px;
+	border: 1px solid #C4C4C4;
+	border-right: 0px;
+	background: #F3F3F3;
+	padding: 0px 0px 0px 2%;
+	position: absolute;
+	height: 25px;
+}
+
+.cleft_memes_search_button{
+	height: 27px;
+	width: 29px;
+	background: url("../../images/main_sprite.png") -222px -70px;
+	cursor: pointer;
+	border: 1px solid #C4C4C4;
+	border-left: 0px;
+	position: absolute;
+	right: 0px;
+	background-color: #F3F3F3;
+}
+
+
+/*content*/
+.memes_container{
+	width: 100%;
+	overflow: hidden;
+}
+
+.memes_container .list_v1{
+	border-bottom: 1px solid #DEDEDE;
+	overflow: hidden;
+	height: 325px;
+	margin-bottom: 30px;
+}
+
+.memes_list_header_container{
+	height: 33px;
+	margin: 0px 0px 10px 20px;
+}
+
+.memes_list_header_img{
+	float: left;
+	border: 1px solid #CBCBCB;
+	height: 25px;
+	width: 25px;
+	padding: 4px 4px 4px 4px;
+	background:#f2f2f2;
+	float:left;
+}
+
+
+.memes_title_v1{
+	font-size: 19px;
+	margin: 10px 0px 10px 20px;
+}
+
+.memes_container .list_v1 .memes_header_v1{
+	float: left;
+	margin: 9px 0px 0px 9px;
+	color: #797979;
+	width:87%;
+}
+
+.memes_container .list_v1 .memes_header_v1 time{ margin-left:20px; }
+
+.memes_list_header_img img{
+	height: 25px;
+	width: 25px;
+}
+
+.smile_icon, .comments_icon{
+	background: url(../../images/main_sprite.png) -308px -277px;
+	width: 11px;
+	height: 11px;
+	margin-left: 20px;
+	display: inline-block;
+}
+
+.comments_icon{
+	background-position: -294px -277px !important;
+	margin-left: 10px !important;
+}
+
+/*right column*/
+.memes_cright_container{
+	width: 23%;
+	margin-top: 90px;
+	padding-left: 1.5%;
+}
+
+.memes_adv{
+	width:100%;
+	height:250px;
+	background:#ebebeb;
+	border:1px dashed #CACACA;
+	position:relative;
+}
+
+.memes_adv_title{
+	position:absolute;
+	width:100%;
+	text-align:center;
+	top:50%;
+	margin-top:-13px;
+	color:#757575;
+	font-size:14px;
+}
+
+/* right column navigation */
+.memes_cright_navigation{
+	margin: 30px 0px 30px 0px;
+	font-size: 14px;
+}
+
+.music_cright_list li{
+	overflow:hidden;
+	margin-top:10px;	
+}
+
+.music_cright_header{
+	overflow:hidden;
+}
+
+.music_cright_picture{
+	float: left;
+	border: 1px solid #CBCBCB;
+	height: 25px;
+	width: 25px;
+	padding: 4px 4px 4px 4px;
+}
+
+.music_cright_time{
+	float:right;
+	margin-right: 10px;
+	color:#797979;
+}
+
+.music_cright_action{
+	color:#797979;
+}
+
+.music_cright_htitle{
+	margin-top: 10px;
+	float: right;
+	width: 256px;
+}
+
+.music_cright_picture img{
+	height: 25px;
+	width: 25px;
+}
+
+.music_cright_content{
+	margin-top:8px;
+}
+
+.music_cright_profile, .music_cright_profile img{
+	height:70px;
+	width:70px;
+	float:left;
+}
+
+.music_cright_profile{
+	margin-right:10px;
+}
+
+.music_cright_content_artist{
+	float: left;
+	font-weight: 700;
+	width: 189px;
+	margin-right: 31px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.music_cright_content_info{
+	margin-top:3px;
+	color:#797979;
+}
+
+.memes_container_v1{
+	margin-left: 20px;
+}
+
+.memes_container_v1 img{
+	width:100%;
+	position:absolute;
+	top:0px;
+}
+
+.memes_img_container_v1{
+	height:238px;
+	position:relative;
+	width:50%;
+	overflow:hidden;
+	float:left;
+}
+
+.memes_info_box_v1{
+	float: right;
+	height: 216px;
+	width: 47%;
+}
+
+.memes_tools_container_v1{
+	margin-top:10px;
+	height:41px;
+	margin-bottom:20px;
+}
+
+.memes_tools_dislike_v1{
+	background: url(../../images/main_sprite.png) -1px -290px;
+	width: 43px;
+	height: 41px;
+	float:left;
+	cursor:pointer;
+}
+
+.memes_tools_dislike_v1:hover{background-position: -47px -290px;}
+.memes_tools_dislike_v1.active, .memes_tools_dislike_v1:active{background-position: -93px -290px;}
+
+.memes_tools_like_v1{
+	background: url(../../images/main_sprite.png) -141px -290px;
+	width: 43px;
+	height: 41px;
+	float:left;
+	cursor:pointer;
+}
+
+.memes_tools_like_v1:hover{background-position: -187px -290px;}
+.memes_tools_like_v1.active, .memes_tools_like_v1:active{background-position: -233px -290px;}
+
+.memes_tools_favourite_v1{
+	background: url(../../images/main_sprite.png) -280px -290px;
+	width: 43px;
+	height: 41px;
+	float:left;
+	cursor:pointer;
+	margin-left:10px;
+}
+
+.memes_tools_favourite_v1:hover{background-position: -280px -334px;}
+.memes_tools_favourite_v1:active{background-position: -280px -379px;}
+
+.memes_tools_comment_v1{
+	background: url(../../images/main_sprite.png) -1px -334px;
+	width: 43px;
+	height: 41px;
+	float:left;
+	cursor:pointer;
+}
+
+.memes_tools_comment_v1:hover{background-position: -47px -335px;}
+.memes_tools_comment_v1:active{background-position: -93px -335px;}
+
+.memes_tools_share_v1{
+	background: url(../../images/main_sprite.png) -141px -335px;
+	width: 43px;
+	height: 41px;
+	float:left;
+	cursor:pointer;
+	margin-left:10px;
+}
+
+.memes_tools_share_v1:hover{background-position: -187px -335px;}
+.memes_tools_share_v1:active{background-position: -233px -335px;}
+
+.meme_info_comment_container{
+	border:1px solid #fff;
+	outline: 1px solid #DDD;
+	background: #F3F3F3;
+	overflow: hidden;
+}
+
+.meme_info_comment_box1{
+	width:49%;
+	height:97px;
+	float:left;
+	margin-bottom:16px;
+}
+
+.meme_info_comment_box2{
+	width:44%;
+	height:97px;
+	float:right;
+	margin-bottom:16px;
+	margin-right: 13px;
+}
+
+.meme_info_comment_box3{
+	height:50px;
+	clear:both;
+	width:96%;
+}
+
+.meme_info_comment_username{
+	width: 55%;
+	float: left;
+	margin: 8px;
+	text-transform:capitalize;
+	font-weight:700;
+}
+
+.meme_info_comment_likes{
+	float: right;
+	width: 13%;
+	margin: 8px;
+	text-align: right
+}
+
+.meme_info_comment_comment{
+	clear: both;
+	width: 92%;
+	margin: 8px;
+	word-break: break-word;
+	height: 61%;
+	overflow: hidden;
+}
+
+.memes_categories_menu, .memes_categories_old_menu{
+	float: right;
+	position:relative;
+	top: 25px;
+	background: -webkit-gradient(linear, left top, left bottom, from(#efefef), to(#dcdcdc));	
+	background-image: -o-linear-gradient(top, #efefef, #dcdcdc);
+	background-image: -moz-linear-gradient(top, #efefef, #dcdcdc);
+}
+
+.memes_categories_menu{right:10px;}
+
+.memes_categories_menu .swm_select_button_text, .memes_categories_old_menu .swm_select_button_text{
+	padding-top: 3px;
+	color:#717171;
+}
+
+.memes_categories_menu ..swm_select_button_arrow, .memes_categories_old_menu ..swm_select_button_arrow{
+	right: 9px;
+	background: url("../images/main_sprite.png") -22px -22px;
+}
+
+
+.cleft_memes_searchv2{
+	width: 400px;
+	overflow: hidden;
+	position: absolute;
+	bottom: 35px;
+	right: 0px;
+	bottom: 37px;
+}
+
+
+/*memes list version 2*/
+.list_v2{
+	display: inline-block;
+	width: 23.6%;
+	height: 160px;
+	margin-left: 1%;
+}
+
+.memes_img_container_v2{
+	position: relative;
+	overflow: hidden;
+	width: 100%;
+	height: 115px;
+}
+
+.memes_img_container_v2 a{
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.memes_img_container_v2 a img{
+	position: absolute;
+}
+
+.memes_img_container_v2 img{
+	position: absolute;
+	width: 100%;
+	left: 0px;
+	top: 0px;
+	min-height:115px;
+}
+
+.memes_container_v2 {
+	width: 100%;
+	overflow: hidden;
+	margin-left: 1%;
+}
+
+.memes_title_v2{
+	font-weight: bold;
+	margin-top: 6px;
+	display: block;
+}
+
+/* This rule indicates that css has been applied */
+.dummy_memes{
+	display: none;
+}

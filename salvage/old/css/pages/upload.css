@@ -1,0 +1,464 @@
+.upload_error{
+	clear: both;
+	float: right;
+	margin-top: 23px;
+	color: red;
+}
+
+.upload_error:first-letter {
+    text-transform:capitalize;
+}
+
+.upload_front_page_wrapper{
+	text-align:center;
+	margin-top:50px;
+}
+
+.upload_front_page_wrapper p{
+	margin-top:20px;
+}
+
+.upload_select{
+   background: url("../../images/main_sprite.png") repeat scroll -462px 0 transparent;
+    height: 36px;
+    margin: 30px auto auto;
+    overflow: hidden;
+    position: relative;
+    width: 137px;
+}
+
+/*meme section*/
+.upload_meme_wrapper{
+	margin-top: 20px;
+	margin-left: 2%;
+	overflow: hidden;
+	width: 100%;
+	display: none;
+	position: relative;
+}
+
+
+.upload_inprogress{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 59%;
+	z-index: 9999;
+	background: -webkit-gradient(linear, left top, left bottom, from(#C9CBCC), to(#f3f3f3));
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#C9CBCC', endColorstr='#f3f3f3');
+	background-image: -o-linear-gradient(top, #C9CBCC, #f3f3f3);
+	background-image: -moz-linear-gradient(top, #C9CBCC, #f3f3f3);
+	opacity: 0.5;
+	display: none;
+}
+
+
+.upload_link{
+	margin-top:10px;
+	margin-bottom:20px;
+	color:#757575;
+}
+
+.upload_link a{color:#3b5998;}
+
+.upload_section_left{
+	width: 33%;
+	height: 300px;
+}
+
+.upload_meme_bg{
+	width:100%;
+	height:206px;
+	position:relative;
+	overflow:hidden;
+}
+
+.upload_meme_bg img{
+	width:100%;
+	position:absolute;
+	top:0px;
+	left:0px;
+}
+
+.meme_upload_notice{
+	margin-top:20px;
+}
+
+.meme_upload_section_right{
+	width: 47%;
+	margin-right: 23px;
+	margin-left: 1%;
+}
+
+.um_title{
+	width: 98%;
+	margin-bottom: 15px;
+	color: #878787;
+}
+
+.meme_upload_section_right textarea{
+	width: 98%;
+	margin-bottom: 15px;
+	color: #878787;
+	resize: none;
+}
+
+.upload_meme_tags{
+	border: 1px solid #C4C4C4;
+	margin-bottom: 15px;
+	height: 31px;
+	width: 100%;
+}
+
+.upload_tags_container{
+	margin-bottom:15px;
+}
+
+.meme_upload_description{
+	height:106px;
+	padding-top:5px;
+}
+
+.meme_upload_search_container{
+	width: 35%;
+	position: relative;
+	height: 29px;
+	border: 1px solid #C4C4C4;
+	float: left;
+	margin-right: 2%;
+}
+
+.upload_music_genre{
+	width: 35%;
+	position: relative;
+	height: 29px;
+	border: 1px solid #C4C4C4;
+	float: left;
+	margin-right: 2%;
+}
+
+.meme_category, .track_category{
+	width: 84% !important;
+	font-size: 12px;
+	border: 1px solid #C4C4C4;
+	border-right: 0px;
+	background: #F3F3F3;
+	float: left;
+	height: 29px;
+}
+
+.meme_upload_section_right .swm_select_open_button .swm_select_button_text{
+	color:#878787;
+}
+
+.meme_download_container{
+	border: 1px solid #C4C4C4;
+	border-right: 0px;
+	width: 65%;
+	height: 19px;
+	padding: 7px 0px 3px 5%;
+	color: #878787;
+	margin-right: -1px;
+	float: left;
+}
+
+.upload_track_download_container{
+	border: 1px solid #C4C4C4;
+	border-right: 0px;
+	width: 65%;
+	height: 19px;
+	padding: 7px 0px 3px 5%;
+	color: #878787;
+	margin-right: -1px;
+	float: left;
+}
+
+.meme_download{
+	float: left;
+}
+
+.meme_upload_download_wrapper{
+	float: left;
+	width: 35%;
+	margin-right: 2%;
+}
+
+.upload_track_download_wrapper{
+	float: left;
+	width: 35%;
+	margin-right: 2%;
+}
+
+.meme_privacy{
+	position: relative;
+	float: left;
+}
+
+.track_privacy{}
+
+.track_privacy .swm_select_open_button .swm_select_button_text,
+.track_download .swm_select_open_button .swm_select_button_text{
+	color:#878787;
+}
+
+.meme_upload_terms{
+	clear:both;
+	margin-top:10px;
+}
+
+.meme_upload_terms a{
+	color:#3b5998;
+}
+
+.meme_save_container{
+	width: 81%;
+}
+
+.upload_save, .upload_cancel{
+	background:#7b7b7b;
+	width:119px;
+	height:30px;
+	color:#fff;
+	cursor:pointer;
+	float:right;
+	margin-top:50px;
+}
+
+.upload_save_music{
+	clear: both;
+	margin-top: 0px;
+	margin-right: 21px;
+}
+
+.upload_save:hover{background:#1b88e4;}
+.upload_save:active{background:#1575c6;}
+
+.upload_cancel{
+	background:none;
+	color:#717171;
+	width:80px;
+	line-height: 30px;
+}
+
+.upload_cancel:hover{
+	text-decoration:underline;
+}
+
+/*Music section*/
+.music_upload_wrapper{
+	margin-top: 20px;
+	margin-left: 20px;
+	overflow: hidden;
+}
+
+.music_upload_section_left{
+	float:left;
+	margin-top:20px;
+	width:67%;
+}
+
+.music_upload_section_right{
+	float: right;
+	margin-top: 44px;
+	width: 30%;
+	width: 31.5%;
+}
+
+.music_upload_progress{
+	color:#484848;
+}
+
+.music_upload_time_left{
+	float:right;
+	color:#484848;
+	margin-right:10px;
+}
+
+.music_upload_bar_container{
+	height:29px;
+	border:1px solid #c2c2c2;
+	margin-top:10px;
+	position:relative;
+	margin-bottom:10px;
+}
+
+.music_upload_bar_container .swu_percentage{
+	right: 10px;
+	left: auto ;
+	color: #878787;
+	text-align: right ;
+	margin-top: 6px;
+	width: 50px;
+}
+
+.music_upload_bar{
+	height:100%;
+	width:63%;
+	background:#c6cde0;
+}
+.music_upload_left_column{
+	float:left;
+	width:21%;
+}
+
+.music_upload_bg {
+	width:100%;
+	position: absolute;
+	left: 0px;
+}
+
+.upload_track_cover_container{
+	position: relative;
+	width: 100%;
+	height: 172px;
+	overflow: hidden;
+}
+
+.music_browse{
+	border: 1px solid #C2C2C2;
+	color: #878787;
+	margin-top: 10px;
+	padding: 6px 0px 6px 10px;
+	position: relative;
+	overflow: hidden;
+}
+
+.music_browse .swu_browse_button{text-align:left !important;}
+
+.music_upload_right_column{
+	float:right;
+	width:77%;
+}
+
+.music_upload_right_column input, .track_description{
+	width: 98%;
+	color: #878787;
+	margin-bottom: 15px;
+}
+
+.upload_music_tags{
+	border: 1px solid #C4C4C4;
+	margin-bottom: 15px;
+	height: 31px;
+	width: 100%;
+	position: relative;
+	z-index: 9999;
+}
+
+.upload_track_search_artist{
+	width: 35%;
+	position: relative;
+	height: 29px;
+	border: 1px solid #C4C4C4;
+	float: left;
+	margin-right: 2%;
+}
+
+.track_artist_name{
+	width: 97% !important;
+	font-size: 12px;
+	border: 1px solid #C4C4C4;
+	border-right: 0px;
+	background: #F3F3F3;
+	float: left;
+	padding: 0px 0px 0px 3%;
+}
+
+.music_artist_name_button{
+	height: 31px;
+	width: 26px;
+	background: url("../../images/main_sprite.png") -221px -67px;
+	cursor: pointer;
+	border: 1px solid #C4C4C4;
+	border-left: 0px;
+	position: absolute;
+	right: -1px;
+	background-color: #F3F3F3;
+}
+
+.music_title{
+	float: right;
+	width: 61% !important;
+	padding-left: 1%;
+}
+
+.track_description{
+	resize: none;
+	width: 98%;
+	height: 78px;
+	padding-top: 10px;
+	padding-left: 2%;
+}
+
+.music_download_container{
+	margin-left:2%;
+	float:left;
+	border:1px solid #C4C4C4;
+	border-right:0px;
+	width:25%;
+	height:19px;
+	padding:7px 0px 3px 10px;
+	color:#878787;
+}
+
+.music_privacy{ 
+	left: 2%;
+	position: relative; 
+}
+
+.music_terms a{color:#3b5998;}
+
+.music_terms{
+	clear:both;
+	padding-top:20px;
+	padding-right:10px;
+}
+.mr_title{margin:8px 0px 20px 0px}
+.mr_notice{margin-top:10px;}
+
+.m_buy_link, .m_label, .m_bpm{
+	display:inline-block;
+	width:43%;
+	margin-bottom:10px;
+	color:#878787;	
+}
+
+.m_link_title, .m_label_link, .m_key{
+	display: inline-block;
+	width: 42%;
+	margin-bottom: 10px;
+	color: #878787;
+	position: relative;
+	left: 10px;
+}
+
+.upl_track_artists{
+	position: relative;
+	overflow: hidden;
+	width: 30%;
+	height: 40px;
+}
+
+.upl_track_artist{
+	font-weight: bold;
+	font-size: 11px;
+	margin-left: 4px;
+	margin-top: 3px;
+	color: #515151;
+	width: 55%;
+	height: 40px;
+}
+
+.swa_li:hover .upl_track_artist{
+	color: #fff;
+}
+
+.upl_track_artists img{
+	position: absolute;
+}
+
+/* This rule indicates that css has been applied */
+.dummy_upload{
+	display: none;
+}

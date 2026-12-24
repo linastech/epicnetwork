@@ -1,0 +1,486 @@
+/*--------------------------------- Content Slider Plugin ---------------------------------*/
+
+
+/* basic scrollbar styling */
+/* vertical scrollbar */
+.mCSB_container{
+	width:auto;
+	margin-right:16px;
+	overflow:hidden;
+	z-index: 99;
+}
+.mCSB_container.mCS_no_scrollbar{
+	margin-right:0;
+}
+.mCS_disabled .mCSB_container.mCS_no_scrollbar,
+.mCS_destroyed .mCSB_container.mCS_no_scrollbar{
+	margin-right:30px;
+}
+.mCustomScrollBox .mCSB_scrollTools{
+	width:16px;
+	height:100%;
+	top:0;
+	right:0;
+}
+.mCSB_scrollTools .mCSB_draggerContainer{
+	height:100%;
+}
+.mCSB_scrollTools .mCSB_draggerContainer{
+	box-sizing: border-box;
+	padding-bottom: 30px;
+}
+.mCSB_scrollTools .mCSB_draggerRail{
+	width: 100%;
+	height: 100%;
+}
+.mCSB_scrollTools .mCSB_dragger{
+	cursor:pointer;
+	width:100%;
+	height:30px;
+}
+.mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar{
+	width:100%;
+	height:100%;
+	background-color: #939393;
+}
+.mCSB_scrollTools .mCSB_buttonUp{
+	width: 8px;
+	height: 5px;
+	background: url('../images/main_sprite.png')-34px -23px;
+	position: relative;
+	cursor: pointer;
+	margin: auto;
+	margin-bottom: 8px;
+}
+.mCSB_scrollTools .mCSB_buttonDown{
+	width: 9px;
+	height: 5px;
+	background: url('../images/main_sprite.png') -22px -23px;
+	position: relative;
+	cursor: pointer;
+	margin: auto;
+	margin-top: -18px;
+}
+
+
+/* Upload */
+.swu_input{
+	opacity: 0;
+	filter:alpha(opacity=0);
+	font-size:50px;
+	cursor:pointer;
+	height:50px;
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	z-index: 999;
+}
+
+.swu_browse_button{
+	text-align: center;
+	top: 25%;
+	height: 75%;
+	position: relative;
+}
+
+.swu_progress_container{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	left: 0px;
+	top: 0px;
+}
+
+.swu_progress_bar{
+	width:0%;
+	height:100%;
+	background:#C6CDE0;
+}
+
+.swu_percentage{
+	position: absolute;
+	width: 100%;
+	text-align: center;
+	top: 0px;
+	left: 0px;
+	margin-top: 25%;
+	display:none;
+}
+
+/*-------------------------------------------SELECT MENU PLUGIN---------------------------------*/
+.swm_container{
+	display:-moz-inline-stack;
+	display:inline-block;
+	zoom:1;
+	*display:inline;
+	vertical-align: top;
+}
+
+.swm_select_open_button{
+	border:1px solid #c4c4c4;
+	cursor:pointer;
+	position:relative;
+	background:#f3f3f3;
+	width:100%;
+	height:100%;
+}
+
+.swm_select_open_button:hover{background:#dedede;}
+
+.swm_select_button_text{
+	float: left;
+	padding-left: 10px;
+	padding-top: 8px;
+}
+
+.swm_select_button_arrow{
+	float: right;
+	width: 8px;
+	height: 7px;
+	background: url("../images/main_sprite.png") -11px -23px;
+	position: relative;
+	top: 50%;
+	right: 9px;
+	margin-top: -2px;
+	z-index:10;
+}
+
+.swm_select_container{
+	border: 1px solid #C4C4C4;
+	position: relative;
+	width: 100%;
+	background: #F3F3F3;
+	overflow: hidden;
+	z-index: 999999999;
+	display: none;
+	bottom: 1px;
+}
+
+.swm_select_content_container{
+	position:relative;
+	width:100%;
+}
+
+.swm_select_content_container ul li{
+	font-size: 14px;
+	padding: 3px 0px 3px 11px;
+	cursor:pointer;
+	color:#878787;
+}
+
+.swm_select_content_container ul li:hover{background: #3664FE;color:#fff;}
+
+.swm_select_slider{
+	float: right;
+	width: 18px;
+	position: absolute;
+	background: #E7E7E7;
+	top: 0px;
+	right: 0px;
+	z-index: 999;
+}
+
+/*-------------------------------------------Gallery popup---------------------------------*/
+.swg_container{
+	border:1px solid #757575;
+	width:769px;
+	height:460px;
+	position:fixed;
+	left:50%;
+	top:50%;
+	margin-top:-230px;
+	margin-left:-384px;
+	background:#fff;
+	z-index: 99999999999;
+	display: none;
+}
+
+.swg_header{
+	background:#000;
+	height:90px;
+}
+
+.swg_title{
+	float: left;
+	color: #d6d6d6;
+	margin: 33px;
+	font-size: 18px;
+}
+
+.swg_upload{
+	border: 1px solid white;
+	color: #D6D6D6;
+	font-size: 16px;
+	cursor: pointer;
+	float: right;
+	overflow: hidden;
+	width: 60px;
+	padding: 7px;
+	margin: 27px;
+	position: relative;
+}
+
+.swg_upl_progress{
+	width: 40px;
+	height: 20px;
+	float: right;
+	margin-top: 37px;
+	color: white;
+	position: relative;
+}
+
+.swg_upload:hover{background:#2e2e2e;}
+.swg_upload:active{background:#393939;}
+
+.swg_content_top{
+	margin: 20px 0px 20px 0px;
+	height: 140px;
+	position: relative;
+	width: 99999%;
+}
+
+.swg_content_bottom{
+	margin: 20px 0px 20px 0px;
+	height: 120px;
+	position: relative;
+	width: 99999%;
+}
+
+.swg_current, .swg_total{
+	display:inline-block;
+}
+
+.swg_previous{
+	width: 14px;
+	height: 22px;
+	background: url(../images/main_sprite.png) -449px -260px;
+	cursor: pointer;
+	float:right;
+	margin-left: 20px;
+}
+
+.swg_next{
+	width: 14px;
+	height: 22px;
+	background: url(../images/main_sprite.png) -466px -260px;
+	cursor: pointer;
+	margin-left:15px;
+	float:right;
+}
+
+.swg_pages{
+	float:left;
+	margin-top: 4px;
+}
+
+.swg_pagination{
+	float: left;
+	margin: 14px;
+}
+
+.swg_footer{
+	height:50px;
+	background:#e4e4e4;
+}
+
+.swg_content_top img, .swg_content_bottom img{
+	margin-right: 10px;
+	height: 126px;
+	margin-bottom: 19px;
+	cursor:pointer;
+}
+
+.swg_content_top img:hover, .swg_content_bottom img:hover, .swg_content_top img.active, .swg_content_bottom img.active{
+	box-shadow: 0px 0px 9px #000;
+}
+
+.swg_content_selected{
+	box-shadow: 0px 0px 9px #000;
+}
+
+.swg_content_wrapper{
+	overflow: hidden;
+	width: 94%;
+	margin: auto;
+	padding-left: 5px;
+	left: -5px;
+	position: relative;
+}
+
+.swg_pagination_pages{
+	margin-top: 4px;
+}
+
+.swg_content_slider{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 99999%;
+	height: 130px;
+	padding: 5px;
+}
+
+.swg_submit, .swg_cancel{
+	background: black;
+	float: right;
+	cursor: pointer;
+	padding: 8px;
+	text-align: center;
+	margin: 7px;
+	font-size: 16px;
+	color: #D6D6D6;
+}
+.swg_submit:hover{background:#2e2e2e;}
+.swg_submit:active{background:#393939;}
+
+.swg_cancel{
+	background:none;
+	color:#6F6C6C;
+}
+
+.swg_cancel:hover{
+	text-decoration:underline;
+}
+
+/*------ Tags ------*/
+.swt_container{
+	border: 1px solid #C4C4C4;
+	margin-bottom: 15px;
+	height: 31px;
+	width: 100%;
+	position: relative;
+}
+
+.swt_input{
+	position: absolute;
+	left: 0px;
+	width: 100%;
+	height: 100%;
+	border: 0px;
+	background: none;
+	color: #878787;
+}
+
+.swt_menu_container{
+	border: 1px solid #C4C4C4;
+	width: 100%;
+	background: #F3F3F3;
+	overflow: hidden;
+	z-index: 99999;
+	position: absolute;
+	left: -1px;
+	display: none;
+}
+
+.swt_content{
+	position: relative;
+	height: 100%;
+	width: 100%;
+	overflow: hidden;
+}
+
+.swt_menu_ul{
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.swt_menu_li{
+	font-size: 14px;
+	padding: 5px 0px 5px 11px;
+	cursor: pointer;
+	color: #878787;
+}
+
+.swt_menu_li:hover, .swt_menu_li.active{
+	background: #3664FE;
+	color: #fff;
+}
+
+.swt_tags_container{
+}
+
+.swt_tag_container{
+	position: relative;
+	background: #8ba8d9;
+	border: 1px solid #6898b4;
+	padding: 2px 8px 2px 8px;
+	top: 5px;
+	margin-left: 4px;
+	color: #ffffff;
+	border-radius: 3px;
+	z-index: 99;
+}
+
+.swt_tag_container:hover{
+	background-color: #9ab7e8;
+	border-color:#72a3c0;
+}
+
+.swt_tag_close:hover{background-position: -752px -321px;}
+.swt_tag_close:active{background-position: -752px -307px;}
+
+.swt_tag_close{
+	background: url(../images/main_sprite.png) -752px -337px;
+	width: 12px;
+	height: 10px;
+	margin: 3px -4px 0px 5px;
+	cursor: pointer;
+}
+
+
+/*-------------------------------------------Ajax Search plugin---------------------------------*/
+
+.swa_input{
+	position: absolute;
+	width: 93%;
+	height: 100%;
+	padding-left: 10px;
+	border: 0px;
+	left: 0px;
+	top: 0px;
+	color: #878787;
+}
+
+.swa_content{
+	width: 99%;
+	height: 100%;
+	overflow: hidden;
+	position: relative;
+}
+
+.swa_submit{
+	height: 100%;
+	width: 26px;
+	background: url("../images/main_sprite.png") -221px -67px;
+	cursor: pointer;
+	position: absolute;
+	right: 0px;
+	background-color: #F3F3F3;
+	top: 0px;
+}
+
+.swa_results_container{
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	width: 100%;
+	overflow: hidden;
+	border: 1px solid #C4C4C4;
+	left: -1px;
+	background-color: #f3f3f3;
+	display: none;
+	z-index: 9999999;
+}
+
+.swa_li{
+	font-size: 14px;
+	padding: 5px 0px 5px 11px;
+	cursor: pointer;
+	color: #878787;
+}
+
+.swa_li:hover, .swa_li.active{
+	background: #3664FE;
+	color: #fff;
+}

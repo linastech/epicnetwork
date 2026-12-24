@@ -1,0 +1,63 @@
+.login_left_column{
+	width: 48%;
+	float: left;
+	position: relative;
+	top: 250px;
+	margin-left: 0px;
+	padding-left: 10%;
+}
+
+.login_right_column{
+	width:39%;
+	float:right;
+	position: relative;
+	top: 250px;
+}
+
+.login_right_column input {
+	width: 300px;
+	margin-top:20px;
+}
+
+.login_left_column p, .login_notes{
+	margin-top:20px;
+	line-height:19px;
+	font-weight:700;
+}
+
+.login_submit{
+	background: #7D7D7D;
+	float: left;
+	margin-top: 11px;
+	position: relative;
+	left: 245px;
+	color: white;
+	padding: 6px 15px 6px 15px;
+	cursor: pointer;
+}
+
+.login_notes{
+	margin-top: 60px;
+	text-align: right;
+	padding-right: 170px;
+	line-height: 28px;
+}
+
+.login_notes a{
+	font-weight:700;
+}
+
+.login_notes a:hover{
+	text-decoration:underline;
+}
+
+.login_erro_message{
+	position: absolute;
+	top: 141px;
+	left: 4px;
+}
+
+/* This rule indicates that css has been applied */
+.dummy_login{
+	display: none;
+}

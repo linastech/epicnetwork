@@ -1,0 +1,235 @@
+/*right column begins*/
+.meme_cright_container{
+	width: 25%;
+	margin-top: 80px;
+	margin-bottom: 20px;
+	margin-left: 2%;
+}
+
+.music_adv{
+	width:100%;
+	height:250px;
+	background:#ebebeb;
+	border:1px dashed #CACACA;
+	position:relative;
+}
+
+.music_adv_title{
+	position:absolute;
+	width:100%;
+	text-align:center;
+	top:50%;
+	margin-top:-13px;
+	color:#757575;
+	font-size:14px;
+}
+/*meme section begins*/
+
+.meme_left_column{
+	margin:30px 0px 0px 2.7%;
+	width:69%;
+}
+
+.meme_header_left{
+	float:left;
+	height:50px;
+	width:60%;
+	overflow:hidden;
+}
+
+.meme_header_right{
+	float:right;
+	height:50px;
+	width:39%;
+}
+
+.meme_header_user_pic{
+	position:relative;
+	width: 118px;
+	height: 41px;
+	background: url(../../images/main_sprite.png) -372px -290px;
+	float: right;
+	cursor:pointer;
+}
+
+.meme_header_user_pic img{
+	width: 41px;
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	height: 41px;
+}
+
+.meme_header_user_pic:hover{background-position:-372px -334px;}
+
+.meme_header_user_pic.unfollow{
+	background-position:-372px -378px !important;
+}
+
+.meme_image{
+	width:100%;
+}
+
+.meme_footer{
+	margin-top: 10px;
+	position:relative;
+}
+
+.meme_description{
+	min-height: 30px;
+	margin-top:15px;
+	margin-bottom:20px;
+}
+
+.meme_footer_left{
+	float:left;
+	width:60%;
+	min-height: 100px;
+}
+
+.meme_footer_right{
+	text-align: right;
+	position: absolute;
+	right: 0px;
+	top: 0px;
+	width: 250px;
+	z-index:200;
+}
+
+.meme_dislike{
+	background: url(../../images/main_sprite.png) -1px -290px;
+	width: 43px;
+	height: 41px;
+	cursor:pointer;
+}
+
+.meme_dislike:hover{background-position: -47px -290px;}
+.meme_dislike.active, .meme_dislike:active{background-position: -93px -290px;}
+
+.meme_like{
+	background: url(../../images/main_sprite.png) -141px -290px;
+	width: 43px;
+	height: 41px;
+	cursor:pointer;
+}
+
+.meme_like:hover{background-position: -187px -290px;}
+.meme_like.active, .meme_like:active{background-position: -233px -290px;}
+
+.meme_fav{
+	background: url(../../images/main_sprite.png) -280px -290px;
+	width: 43px;
+	height: 41px;
+	cursor:pointer;
+	margin-left:10px;
+}
+
+.meme_fav:hover{background-position: -280px -334px;}
+.meme_fav:active{background-position: -280px -379px;}
+
+.meme_download{
+	background: url(../../images/main_sprite.png) -1px -378px;
+	width: 43px;
+	height: 41px;
+	cursor:pointer;
+}
+
+.meme_download:hover{background-position: -46px -378px;}
+.meme_download:active{background-position: -93px -378px;}
+
+.meme_share{
+	background: url(../../images/main_sprite.png) -141px -335px;
+	width: 43px;
+	height: 41px;
+	cursor:pointer;
+	margin-left:10px;
+}
+
+.meme_footer_right h3{
+	clear: both;
+	text-align: right;
+	position: relative;
+	top: 10px;
+	margin-bottom:15px;
+}
+
+.meme_footer_right p{
+	margin-bottom:4px;
+	color:#242424;
+}
+
+.meme_share:hover{background-position: -187px -335px;}
+.meme_share:active{background-position: -233px -335px;}
+
+/*comments section begins*/
+.meme_clear{
+	border-top: 1px solid #CACACA;
+	height: 1px;
+	clear: both;
+	margin-left: -30px;
+	width: 75%;
+}
+
+.memes_comments_container{
+	clear: both;
+	width: 89%;
+	padding-top: 15px;
+	position: relative;
+	min-height: 50px;
+}
+
+
+.memes_comments_container .comments_list{
+	min-height: 80px;
+	position:relative;
+	left:0px;
+}
+
+.comments_list img{
+	width: 40px;
+	height: 40px;
+	display:inline-block;
+}
+
+.memes_comments_container .comments_username{
+	color:#484848;
+	font-weight:700;
+}
+
+.memes_comments_container .comment_content{
+	display: inline-block;
+	vertical-align: top;
+	margin-left: 5px;
+	margin-top: 5px;
+	margin-bottom: 40px;
+	width: 84%;
+}
+
+.memes_comments_container .comment_content time{ margin-left: 17px; }
+.memes_comments_container .comment_content p{ 
+	margin-top: 5px; 
+	color:#585858; 
+	word-break: break-all;
+}
+
+.memes_comments_container .comments_tools {
+	margin-top: 9px; 
+	display:none;
+	position: absolute;
+	bottom: 17px;
+}
+
+.memes_comments_container .comments_tools span{ color:#757575; }
+
+.memes_comments_container .comments_tools a{
+	color:#757575; 
+	margin-right: 15px;
+}
+
+.memes_comments_container .comments_list:hover .comments_tools{display:block;}
+
+
+/* This rule indicates that css has been applied */
+.dummy_meme{
+	display: none;
+}
