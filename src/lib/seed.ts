@@ -6,6 +6,16 @@ function seedHash(password: string) {
   return `scrypt:${salt}:${scryptSync(password, salt, 32).toString("hex")}`;
 }
 
+function samplePassword() {
+  return (process.env.SAMPLE_PASSWORD ?? "").trim();
+}
+
+async function applyDemoPassword() {
+  const password = samplePassword();
+  if (!password) return;
+  await sql("update users set password = $1 where username = 'demo'", [seedHash(password)]);
+}
+
 function avatar(seed: string, hue: number) {
   const bg = `hsl(${hue} 62% 48%)`;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" fill="${bg}"/><circle cx="60" cy="46" r="22" fill="#fff" opacity=".9"/><ellipse cx="60" cy="98" rx="36" ry="28" fill="#fff" opacity=".9"/><text x="60" y="54" text-anchor="middle" font-size="22" fill="${bg}" font-family="Arial">${seed.slice(0, 1).toUpperCase()}</text></svg>`;
@@ -17,14 +27,19 @@ function art(title: string, hue: number, kind: "track" | "meme") {
   return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
 }
 
-const cache = globalThis as unknown as { seedPromise?: Promise<void> };
+const cache = globalThis as unknown as { seedPromise?: Promise<void>; demoPassword?: string };
 
 export async function ensureSeed() {
   cache.seedPromise ??= seedOnce().catch((error) => {
     cache.seedPromise = undefined;
     throw error;
   });
-  return cache.seedPromise;
+  await cache.seedPromise;
+  const password = samplePassword();
+  if (password && cache.demoPassword !== password) {
+    await applyDemoPassword();
+    cache.demoPassword = password;
+  }
 }
 
 async function seedOnce() {
@@ -45,7 +60,7 @@ async function seedOnce() {
     ["Armagan", "Huseyin", "armagan", "demo.armagan@epicnetwork.local", "Turkey", "male", false, "Following the scene from Istanbul."],
     ["Epic", "Network", "epicnetwork", "demo@epicnetwork.local", "Internet", "", false, "Official page. Sample revival of the 2012–2015 site."],
     ["Maya", "Chen", "maya", "demo.maya@epicnetwork.local", "Canada", "female", false, "Memes, mixes, and midnight comments."],
-    ["Demo", "User", "demo", "demo.user@epicnetwork.local", "Internet", "male", false, "Sample account. Password epic2012."],
+    ["Demo", "User", "demo", "demo.user@epicnetwork.local", "Internet", "male", false, "Sample account."],
     ["Bea", "Kowalski", "bea", "demo.bea@epicnetwork.local", "Poland", "female", false, "Forum lurker."],
     ["Chris", "Owen", "chris", "demo.chris@epicnetwork.local", "United States", "male", false, "House music."],
     ["Dana", "Ivers", "dana", "demo.dana@epicnetwork.local", "Ireland", "female", false, "Galleries."],
@@ -66,7 +81,7 @@ async function seedOnce() {
         p[1],
         p[2],
         p[2],
-        p[2] === "demo" ? seedHash("epic2012") : seedHash(randomBytes(24).toString("hex")),
+        seedHash(randomBytes(24).toString("hex")),
         avatar(p[2], 20 + i * 37),
         p[4],
         p[5],

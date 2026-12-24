@@ -5,7 +5,7 @@ export default function Page() {
     <div className="legal">
       <h3>Help</h3>
       <p>
-        Sample login: demo / epic2012. Create an account to use the control panel. Change your password from{" "}
+        Create an account to use the control panel. Change your password from{" "}
         <Link href="/settings/overview">Settings</Link>.
       </p>
       <ul>
