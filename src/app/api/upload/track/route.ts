@@ -1,9 +1,9 @@
-import { mkdir, writeFile } from "node:fs/promises";
-import path from "node:path";
 import { NextResponse } from "next/server";
 import { csrfOk, getSessionUser } from "@/lib/auth";
 import { sql } from "@/lib/db";
+import { storeUpload } from "@/lib/media";
 import { activity } from "@/lib/site";
+import { httpUrl, safeHref } from "@/lib/urls";
 
 export async function POST(request: Request) {
   if (!csrfOk(request)) return NextResponse.json({ error: "csrf" }, { status: 403 });
@@ -20,16 +20,15 @@ export async function POST(request: Request) {
   const art = f.get("artwork") as File | null;
   let filePath = "/sample/track1.wav";
   if (file && file.size > 0) {
-    const ext = path.extname(file.name || ".wav") || ".wav";
-    const name = `${Date.now()}-${Math.random().toString(36).slice(2)}${ext}`;
-    await mkdir("public/uploads", { recursive: true });
-    await writeFile(path.join("public/uploads", name), Buffer.from(await file.arrayBuffer()));
-    filePath = `/uploads/${name}`;
+    const saved = await storeUpload(file, "audio");
+    if (!saved.ok) return NextResponse.redirect(new URL(`/upload?e=${saved.error}`, request.url), 303);
+    filePath = saved.url;
   }
   let image = "";
   if (art && art.size > 0) {
-    const buf = Buffer.from(await art.arrayBuffer());
-    image = `data:${art.type || "image/jpeg"};base64,${buf.toString("base64")}`;
+    const saved = await storeUpload(art, "image");
+    if (!saved.ok) return NextResponse.redirect(new URL(`/upload?e=${saved.error}`, request.url), 303);
+    image = saved.url;
   }
   const privacy = String(f.get("privacy") || "public");
   const downloadable = String(f.get("downloadable") || "false") === "true" || String(f.get("downloadable")) === "Yes";
@@ -50,10 +49,10 @@ export async function POST(request: Request) {
       downloadable,
       Number(f.get("bpm") || 0) || null,
       String(f.get("key") || "A"),
-      String(f.get("buy_link") || ""),
-      String(f.get("buy_title") || ""),
+      httpUrl(String(f.get("buy_link") || "")),
+      String(f.get("buy_title") || "").slice(0, 80),
       String(f.get("label") || ""),
-      String(f.get("label_link") || ""),
+      safeHref(String(f.get("label_link") || "")),
     ],
   );
   await sql("update users set tracks_count = tracks_count + 1 where id = $1", [me.id]);

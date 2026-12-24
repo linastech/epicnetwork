@@ -1,5 +1,6 @@
 "use client";
 
+import { safeAssetHref } from "@/lib/urls";
 import { playTrack } from "./Shell";
 
 export function PlayButton({
@@ -22,7 +23,9 @@ export function PlayButton({
       onClick={(e) => {
         e.preventDefault();
         e.stopPropagation();
-        playTrack({ id, title, src, cover, artist });
+        const media = safeAssetHref(src);
+        if (!media) return;
+        playTrack({ id, title, src: media, cover, artist });
         fetch("/api/play", {
           method: "POST",
           headers: { "content-type": "application/json", "x-requested-with": "fetch" },

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { safeAssetHref, safeHttpHref } from "@/lib/urls";
 
 export function ActionBar({
   me,
@@ -40,6 +41,8 @@ export function ActionBar({
   const [playlist, setPlaylist] = useState(false);
   const [lists, setLists] = useState<{ id: number; title: string }[]>([]);
   const [report, setReport] = useState(false);
+  const download = safeAssetHref(downloadHref);
+  const buy = safeHttpHref(buyHref);
 
   async function act(kind: string) {
     if (!me) {
@@ -90,8 +93,8 @@ export function ActionBar({
         <button type="button" onClick={() => act("favorite")}>
           {favorited ? "Favourited" : "Favourite"}
         </button>
-        {canDownload && downloadHref && (
-          <a className="btn grey" href={downloadHref} download>
+        {canDownload && download && (
+          <a className="btn grey" href={download} download>
             Download
           </a>
         )}
@@ -107,8 +110,8 @@ export function ActionBar({
         <button type="button" onClick={() => setReport(true)}>
           Report
         </button>
-        {buyHref && buyTitle && (
-          <a className="btn" href={buyHref} target="_blank" rel="noreferrer">
+        {buy && buyTitle && (
+          <a className="btn" href={buy} target="_blank" rel="noreferrer noopener">
             {buyTitle}
           </a>
         )}

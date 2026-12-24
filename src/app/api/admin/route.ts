@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { csrfOk, getSessionUser } from "@/lib/auth";
 import { sql } from "@/lib/db";
+import { safeHref } from "@/lib/urls";
 
 export async function POST(request: Request) {
   if (!csrfOk(request)) return NextResponse.json({ error: "csrf" }, { status: 403 });
@@ -25,7 +26,7 @@ export async function POST(request: Request) {
     await sql("insert into banners (title, image, link, position) values ($1,$2,$3,$4)", [
       String(f.get("title") || ""),
       String(f.get("image") || ""),
-      String(f.get("link") || ""),
+      safeHref(String(f.get("link") || "")),
       Number(f.get("position") || 1),
     ]);
   }

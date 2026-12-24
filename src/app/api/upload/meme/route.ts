@@ -1,8 +1,7 @@
-import { mkdir, writeFile } from "node:fs/promises";
-import path from "node:path";
 import { NextResponse } from "next/server";
 import { csrfOk, getSessionUser } from "@/lib/auth";
 import { sql } from "@/lib/db";
+import { storeUpload } from "@/lib/media";
 import { activity } from "@/lib/site";
 
 export async function POST(request: Request) {
@@ -15,14 +14,9 @@ export async function POST(request: Request) {
   const file = f.get("file") as File | null;
   let image = "";
   if (file && file.size > 0) {
-    const mime = file.type || "image/jpeg";
-    if (mime.startsWith("image/")) {
-      const ext = path.extname(file.name || ".jpg") || ".jpg";
-      const name = `${Date.now()}-${Math.random().toString(36).slice(2)}${ext}`;
-      await mkdir("public/uploads", { recursive: true });
-      await writeFile(path.join("public/uploads", name), Buffer.from(await file.arrayBuffer()));
-      image = `/uploads/${name}`;
-    }
+    const saved = await storeUpload(file, "image");
+    if (!saved.ok) return NextResponse.redirect(new URL(`/upload?e=${saved.error}`, request.url), 303);
+    image = saved.url;
   }
   const row = await sql<{ id: number }>(
     `insert into memes (user_id, image, title, description, tags, category, privacy, downloadable)

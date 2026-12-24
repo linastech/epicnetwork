@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { safeHref } from "@/lib/urls";
 
 export function HomeClient({
   banners,
@@ -17,7 +18,7 @@ export function HomeClient({
     <div className="banner-wrap">
       <div className="banner-track" style={{ transform: `translateX(-${i * 100}%)` }}>
         {banners.map((b) => (
-          <a className="banner-slide" href={b.link} key={b.id}>
+          <a className="banner-slide" href={safeHref(b.link) || "#"} key={b.id}>
             <img src={b.image} alt="" />
             <div className="cap">{b.title}</div>
           </a>

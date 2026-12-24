@@ -34,12 +34,14 @@ export function UploadClient({ error, notice }: { error?: string; notice: string
           </p>
         )}
         {error === "required" && <p className="hint bad">Title and artist are required</p>}
+        {error === "type" && <p className="hint bad">That file type is not allowed</p>}
+        {error === "size" && <p className="hint bad">That file is too large</p>}
         <div className="upload-choice">
           <label>
             Select your files
             <input
               type="file"
-              accept="audio/*,image/*"
+              accept="audio/wav,audio/mpeg,audio/ogg,image/jpeg,image/png,image/gif,image/webp"
               onChange={(e) => {
                 const f = e.target.files?.[0];
                 if (!f) return;
@@ -58,7 +60,7 @@ export function UploadClient({ error, notice }: { error?: string; notice: string
       <form className="form" action="/api/upload/meme" method="post" encType="multipart/form-data">
         <h3>{full || fileName || "Meme"}</h3>
         <p className="hint">Link will be generated after save: http://www.epicnetwork.com/meme/…</p>
-        <input type="file" name="file" accept="image/*" />
+        <input type="file" name="file" accept="image/jpeg,image/png,image/gif,image/webp" />
         <input name="title" placeholder="Meme title" required onChange={(e) => setFull(e.target.value)} />
         <textarea name="description" placeholder="Description" />
         <input name="tags" placeholder="Tags" />
@@ -94,7 +96,7 @@ export function UploadClient({ error, notice }: { error?: string; notice: string
     <form className="form" action="/api/upload/track" method="post" encType="multipart/form-data">
       <h3>{full || fileName || "Untitled"}</h3>
       <p className="hint">Link will be generated after save: http://www.epicnetwork.com/track/…</p>
-      <input type="file" name="file" accept="audio/*" />
+      <input type="file" name="file" accept="audio/wav,audio/mpeg,audio/ogg" />
       <label>Full track title</label>
       <input
         name="full_title"
@@ -148,7 +150,7 @@ export function UploadClient({ error, notice }: { error?: string; notice: string
         <option value="with-link">With Link</option>
       </select>
       <label>Buy link</label>
-      <input name="buy_link" placeholder="https://" />
+      <input name="buy_link" placeholder="https://" type="url" />
       <input name="buy_title" placeholder="Link title" />
       <label>Record label</label>
       <input name="label" />
@@ -162,7 +164,7 @@ export function UploadClient({ error, notice }: { error?: string; notice: string
         ))}
       </select>
       <label>Track artwork</label>
-      <input type="file" name="artwork" accept="image/*" />
+      <input type="file" name="artwork" accept="image/jpeg,image/png,image/gif,image/webp" />
       <p className="hint">{notice}</p>
       <div className="row2">
         <button className="btn" type="submit">
