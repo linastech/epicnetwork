@@ -1,6 +1,10 @@
+import { randomBytes, scryptSync } from "node:crypto";
 import { sql } from "./db";
 
-const HASH = "scrypt:en-v1-salt:9ebfba239e5c546279f4e830c14dc8b8952ee694797f913b82580cc8692ad85f";
+function seedHash(password: string) {
+  const salt = randomBytes(16).toString("hex");
+  return `scrypt:${salt}:${scryptSync(password, salt, 32).toString("hex")}`;
+}
 
 function avatar(seed: string, hue: number) {
   const bg = `hsl(${hue} 62% 48%)`;
@@ -25,16 +29,21 @@ export async function ensureSeed() {
 
 async function seedOnce() {
   const rows = await sql<{ c: string }>("select count(*)::text as c from users");
-  if (Number(rows[0]?.c ?? 0) > 0) return;
+  if (Number(rows[0]?.c ?? 0) > 0) {
+    await sql(
+      "update users set is_staff = false where username in ('shinigami','remigijus','rnd','epicnetwork')",
+    );
+    return;
+  }
 
   const people = [
-    ["Linas", "Rakauskas", "shinigami", "demo.linas@epicnetwork.local", "Lithuania", "male", true, "Building Epic Network. Music, memes, and a board for the internet."],
-    ["Remigijus", "Maciulis", "remigijus", "demo.remigijus@epicnetwork.local", "Lithuania", "male", true, "Tracks, threads, and late-night mixes."],
-    ["Justinas", "Druskis", "rnd", "demo.rnd@epicnetwork.local", "Lithuania", "male", true, "RnD. I break things so they work."],
+    ["Linas", "Rakauskas", "shinigami", "demo.linas@epicnetwork.local", "Lithuania", "male", false, "Building Epic Network. Music, memes, and a board for the internet."],
+    ["Remigijus", "Maciulis", "remigijus", "demo.remigijus@epicnetwork.local", "Lithuania", "male", false, "Tracks, threads, and late-night mixes."],
+    ["Justinas", "Druskis", "rnd", "demo.rnd@epicnetwork.local", "Lithuania", "male", false, "RnD. I break things so they work."],
     ["Valentinas", "Stripeika", "valentinas", "demo.valentinas@epicnetwork.local", "Lithuania", "male", false, "Forum regular and playlist collector."],
     ["Andrew", "Vinter", "andrew", "demo.andrew@epicnetwork.local", "United Kingdom", "male", false, "Dubstep nights and gallery dumps."],
     ["Armagan", "Huseyin", "armagan", "demo.armagan@epicnetwork.local", "Turkey", "male", false, "Following the scene from Istanbul."],
-    ["Epic", "Network", "epicnetwork", "demo@epicnetwork.local", "Internet", "", true, "Official page. Sample revival of the 2012–2015 site."],
+    ["Epic", "Network", "epicnetwork", "demo@epicnetwork.local", "Internet", "", false, "Official page. Sample revival of the 2012–2015 site."],
     ["Maya", "Chen", "maya", "demo.maya@epicnetwork.local", "Canada", "female", false, "Memes, mixes, and midnight comments."],
     ["Demo", "User", "demo", "demo.user@epicnetwork.local", "Internet", "male", false, "Sample account. Password epic2012."],
     ["Bea", "Kowalski", "bea", "demo.bea@epicnetwork.local", "Poland", "female", false, "Forum lurker."],
@@ -57,7 +66,7 @@ async function seedOnce() {
         p[1],
         p[2],
         p[2],
-        HASH,
+        p[2] === "demo" ? seedHash("epic2012") : seedHash(randomBytes(24).toString("hex")),
         avatar(p[2], 20 + i * 37),
         p[4],
         p[5],

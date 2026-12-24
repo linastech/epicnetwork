@@ -9,7 +9,8 @@ export default function Page() {
       </p>
       <p className="sample">
         Reconstructed from original Kohana PHP, SQL dumps (March 2014), HTML mockups, and the Functions specs. Sample
-        accounts use the password epic2012. Original password hashes and personal emails are not shipped.
+        login is demo / epic2012. Create your own account to use the control panel. Original password hashes and
+        personal emails are not shipped.
       </p>
     </div>
   );

@@ -4,7 +4,10 @@ export default function Page() {
   return (
     <div className="legal">
       <h3>Help</h3>
-      <p>Sample login: demo / epic2012. Staff: shinigami / epic2012.</p>
+      <p>
+        Sample login: demo / epic2012. Create an account to use the control panel. Change your password from{" "}
+        <Link href="/settings/overview">Settings</Link>.
+      </p>
       <ul>
         <li>
           <Link href="/register">Create Account</Link>

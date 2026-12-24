@@ -14,7 +14,7 @@ export default async function LoginPage({
         <p>Listen to music from various record labels and artists</p>
         <p>Chat with friends and follow other people.</p>
         <p>Discover new music and art!</p>
-        <p className="sample">Sample accounts: demo / epic2012 — or shinigami / epic2012 (staff)</p>
+        <p className="sample">Sample account: demo / epic2012. Create your own account to use the control panel.</p>
       </div>
       <form className="form" action="/api/auth/login" method="post">
         <h3>Sign In</h3>

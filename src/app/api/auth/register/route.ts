@@ -54,10 +54,12 @@ export async function POST(request: Request) {
   const hue = (username.charCodeAt(0) * 37) % 360;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" fill="hsl(${hue} 62% 48%)"/><circle cx="60" cy="46" r="22" fill="#fff" opacity=".9"/><ellipse cx="60" cy="98" rx="36" ry="28" fill="#fff" opacity=".9"/><text x="60" y="54" text-anchor="middle" font-size="22" fill="hsl(${hue} 62% 48%)" font-family="Arial">${username.slice(0, 1).toUpperCase()}</text></svg>`;
   const pic = `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+  const staffed = await sql<{ c: string }>("select count(*)::text as c from users where is_staff = true");
+  const isStaff = Number(staffed[0]?.c ?? 0) === 0;
   const row = await sql<{ id: number }>(
-    `insert into users (email, first_name, last_name, username, page_link, password, gender, location, birthday, newsletter, page_name, profile_picture, email_confirmed)
-     values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,true) returning id`,
-    [email, first, last, username, page, hashPassword(password), gender, location, birthday, news, username, pic],
+    `insert into users (email, first_name, last_name, username, page_link, password, gender, location, birthday, newsletter, page_name, profile_picture, email_confirmed, is_staff)
+     values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,true,$13) returning id`,
+    [email, first, last, username, page, hashPassword(password), gender, location, birthday, news, username, pic, isStaff],
   );
   await sql("insert into user_settings (user_id) values ($1)", [row[0].id]);
   await createSession(row[0].id);

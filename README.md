@@ -13,7 +13,7 @@ npm run dev
 
 Open http://localhost:3000
 
-Sample accounts (password `epic2012`): `demo`, `shinigami` (staff), `remigijus`, `maya`.
+Sample login: `demo` / `epic2012`. Create your own account to use the control panel; change a password from Settings.
 
 Local data lives in `.pglite/` (Postgres when published with `cursor-app.json`).
 
