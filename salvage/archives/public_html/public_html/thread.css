@@ -1,0 +1,270 @@
+#thread {
+    margin-top:31px;
+    color:#848484;
+}
+#thread #thread-left {
+    width:636px;
+    min-height: 100px;
+    margin-bottom:20px;
+    display: inline-block;
+    vertical-align: top;
+
+}
+#thread #thread-right {
+    display: inline-block;
+    vertical-align: top;
+    margin-left:14px;
+    width:299px;
+}
+#thread #thread-left .article {
+    margin-left:1px;
+    border:1px solid #c9c9c9;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    padding-bottom: 40px;
+}
+#thread #thread-left .article .avatar{
+    width:71px;
+    height:71px;
+    border:1px solid #c9c9c9;
+    position:absolute;
+    margin-left:-13px;
+    margin-top:-13px;
+}
+#thread #thread-left .article .avatar img {
+    margin-top: 3px;
+    margin-left:3px;
+}
+#thread #thread-left .article .author-name {
+    font-size:14px;
+    font-weight: bold;
+    color:#4c4c4c;
+    margin-top: 13px;
+    margin-left:68px;
+}
+#thread #thread-left .article .publish-time {
+    margin-left: 68px;
+
+    margin-top: 2px;
+}
+#thread #thread-left .article .title {
+    margin-top:25px;
+    margin-left:15px;
+}
+#thread #thread-left .article p {
+    margin-top:13px;
+    margin-bottom: 13px;
+    margin-left:15px;
+    margin-right:15px;
+    line-height: 18px;
+}
+#thread #thread-left .info {
+    margin-top:12px;
+    border-bottom:1px solid #e0e0e0;
+    padding-bottom: 25px;
+}
+#thread #thread-left .info .title {
+    font-size:21px;
+    color:#484848;
+    display:inline-block;
+    vertical-align: top;
+}
+#thread #thread-left .info .counter {
+    font-size:14px;
+    margin-left:4px;
+    padding-top:7px;
+    margin-right:25px;
+    width:150px;
+    display:inline-block;
+    vertical-align: top;
+}
+#thread #thread-left .info .shares {
+    width:200px;
+    text-align: right;
+    font-size:21px;
+    color:#484848;
+    float: right;
+    display:inline-block;
+    vertical-align: top;
+}
+#thread #thread-left .info .upload-date {
+    background:url('images/world-icon.png') right center no-repeat;
+    font-size:14px;
+    display:inline-block;
+    vertical-align: top;
+    margin-right: 178px;
+    padding-right:19px;
+}
+#thread #thread-left .info .likes, #thread #thread-left .info .dislikes, #thread #thread-left .info .comments {
+    display:inline-block;
+    vertical-align: top;
+    margin-left:9px;
+    padding-top: 4px;   
+}
+#thread #thread-left .info .author-info {
+    margin-top:23px;
+}
+#thread #thread-left .info .author-info img {
+    position:absolute;
+}
+#thread #thread-left .info .author-info * {
+    display: inline-block;
+    vertical-align: top;
+
+}
+#thread #thread-left .info .author-info .username {
+    font-size: 18px;
+    width:500px;
+    margin-top:3px;
+    margin-left:52px;
+}
+#thread #thread-left .info .author-info .followers {
+    margin-left:52px;
+}
+#thread #thread-left .info .author-info .videos,
+#thread #thread-left .info .author-info .images,
+#thread #thread-left .info .author-info .tracks {
+    margin-left: 8px;
+}
+.author-info .follow {
+    background: url('images/follow.png') 14px center no-repeat;
+    padding-left: 30px;
+    width:84px;
+    position:absolute;
+    margin-top: -15px;
+    margin-left:15px;
+}
+#thread #thread-left .info .author-info .edit {
+    margin-left:210px;
+    margin-top: -15px;
+}
+#thread #thread-left .related {
+    margin-bottom: 17px;
+}
+
+#thread #thread-left .related .post{
+    border-bottom:1px solid #e0e0e0;
+    padding-top: 16px;
+    padding-bottom: 9px;
+}
+#thread #thread-left .post:hover {
+    background: #f3f3f3;
+}
+#thread #thread-left .related .post img{
+    display: inline-block;
+}
+#thread #thread-left .related .post .meta {
+    display: inline-block;
+    vertical-align: top;
+    color:#848484;
+    line-height: 19px;
+    margin-left: 8px;
+}
+#thread #thread-left .related .post .meta .title{
+    font-size:14px;
+    color:#696969;
+    display: inline-block;
+    vertical-align: top;
+    width:474px;
+}
+#thread #thread-left .related .post .meta .relatet_string{
+    display: inline-block;
+    vertical-align: top;
+    padding-top: 3px;
+}
+#thread .show_more {
+    width:132px;
+    text-align: left;
+    padding-left: 17px;
+    border-radius: 3px;
+    -webkit-border-radius:3px;
+    -moz-border-radius:3px;
+}
+#thread #thread-right .buttons {
+    border-bottom:1px solid #e0e0e0;
+    padding-bottom: 15px;
+    width:100%;
+}
+.buttons .like{
+    background: url('images/like.png') 12px center no-repeat;
+    padding-left: 15px;
+    vertical-align: top;
+}
+.buttons .dislike{
+    background: url('images/dislike.png') center center no-repeat;
+    width:40px;
+    margin-left: -4px;
+    border-left:0;
+     vertical-align: top;
+}
+.buttons .share {
+    background: url('images/share.png') 12px center no-repeat;
+    padding-left: 31px; 
+    width:82px;
+    margin-left:5px;
+     vertical-align: top;
+}
+.buttons .arrow{
+    margin-left:5px;
+    background: url('images/down_arrow.png') center center no-repeat;
+    width:40px;
+     vertical-align: top;
+}
+#thread #thread-right .comment {
+    padding-top: 14px;
+}
+#thread #thread-right .comment img{
+    display: inline-block;
+}
+#thread #thread-right .comment input{
+    display: inline-block;
+    vertical-align: top;
+    height:25px;
+    color:#808080;
+    width: 238px;
+    border:1px solid #C7C7C7;
+    padding-left: 10px;
+    margin-left: 5px;
+}
+#thread #thread-right .comments {
+    margin-top: 18px;
+    margin-left:6px;
+}
+#thread #thread-right .comments img {
+    display: inline-block;
+}
+#thread #thread-right .comments .meta {
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 11px;
+    line-height: 18px;
+    width:238px;
+}
+#thread #thread-right .comments .entry {
+    margin-bottom: 18px;
+}
+#thread #thread-right .comments .entry:hover {
+    background: url('images/close.png') right top no-repeat;
+}
+#thread #thread-right .comments .meta .username{
+    font-size: 14px;
+    color:#484848;
+    display: inline-block;
+}
+#thread #thread-right .comments .meta .time{
+    display: inline-block;
+    vertical-align: top;
+}
+#thread #thread-right .comments .meta .like{
+    display: inline-block;
+    vertical-align: top;
+    width:70px;
+}
+#thread #thread-right .comments .meta .dislike{
+    display: inline-block;
+    vertical-align: top;
+}
+#thread #thread-right #comments_count, #thread #thread-right #show_all {
+    margin-top:10px;
+}

@@ -1,0 +1,246 @@
+#song {
+    margin-top:31px;
+    color:#848484;
+}
+#song #song-left {
+    width:636px;
+    min-height: 100px;
+    margin-bottom:20px;
+    display: inline-block;
+    vertical-align: top;
+
+}
+#song #song-right {
+    display: inline-block;
+    vertical-align: top;
+    margin-left:14px;
+    width:299px;
+}
+#song #song-left .song {
+
+}
+
+#song #song-left .song .avatar {
+    display: inline-block;
+    vertical-align: top;
+}
+#song #song-left .song .track {
+    display: inline-block;
+    vertical-align: top;
+    padding-top: 5px;
+}
+#song #song-left .info {
+    margin-top:12px;
+    border-bottom:1px solid #e0e0e0;
+    padding-bottom: 25px;
+}
+#song #song-left .info .title {
+    font-size:21px;
+    color:#484848;
+    display:inline-block;
+    vertical-align: top;
+}
+#song #song-left .info .counter {
+    font-size:14px;
+    margin-left:4px;
+    padding-top:7px;
+    margin-right:25px;
+    width:150px;
+    display:inline-block;
+    vertical-align: top;
+}
+#song #song-left .info .shares {
+    width:200px;
+    text-align: right;
+    font-size:21px;
+    color:#484848;
+    display:inline-block;
+    vertical-align: top;
+    float: right;
+}
+#song #song-left .info .upload-date {
+    background:url('images/world-icon.png') right center no-repeat;
+    font-size:14px;
+    display:inline-block;
+    vertical-align: top;
+    margin-right: 178px;
+    padding-right:19px;
+}
+#song #song-left .info .likes, #song #song-left .info .dislikes, #song #song-left .info .comments {
+    display:inline-block;
+    vertical-align: top;
+    margin-left:9px;
+    padding-top: 4px;   
+}
+#song #song-left .info .desc {
+    font-size: 12px;
+    margin-top:14px;
+    display: block;
+}
+#song #song-left .info .author-info {
+    margin-top:23px;
+}
+#song #song-left .info .author-info img {
+    position:absolute;
+}
+#song #song-left .info .author-info * {
+    display: inline-block;
+    vertical-align: top;
+
+}
+
+#song #song-left .info .author-info .username {
+    font-size: 18px;
+    width:500px;
+    margin-top:3px;
+    margin-left:52px;
+}
+#song #song-left .info .author-info .followers {
+    margin-left:52px;
+}
+#song #song-left .info .author-info .videos,
+#song #song-left .info .author-info .images,
+#song #song-left .info .author-info .tracks {
+    margin-left: 8px;
+}
+.author-info .follow {
+    background: url('images/follow.png') 14px center no-repeat;
+    padding-left: 30px;
+    width:84px;
+    position:absolute;
+    margin-top: -15px;
+    margin-left:15px;
+}
+#song #song-left .info .author-info .edit {
+    margin-left:210px;
+    margin-top: -15px;
+}
+#song #song-left .related {
+    margin-bottom: 17px;
+}
+
+#song #song-left .related .post{
+    border-bottom:1px solid #e0e0e0;
+    padding-top: 16px;
+    padding-bottom: 9px;
+}
+#song #song-left .post:hover {
+    background: #f3f3f3;
+}
+#song #song-left .related .post img{
+    display: inline-block;
+}
+#song #song-left .related .post .meta {
+    display: inline-block;
+    vertical-align: top;
+    color:#848484;
+    line-height: 19px;
+    margin-left: 8px;
+}
+#song #song-left .related .post .meta .title{
+    font-size:14px;
+    color:#696969;
+    display: inline-block;
+    vertical-align: top;
+    width:474px;
+}
+#song #song-left .related .post .meta .relatet_string{
+    display: inline-block;
+    vertical-align: top;
+    padding-top: 3px;
+}
+#song .show_more {
+    width:132px;
+    text-align: left;
+    padding-left: 17px;
+    border-radius: 3px;
+    -webkit-border-radius:3px;
+    -moz-border-radius:3px;
+}
+#song #song-right .buttons {
+    border-bottom:1px solid #e0e0e0;
+    padding-bottom: 15px;
+    width:100%;
+}
+.buttons .like{
+    background: url('images/like.png') 12px center no-repeat;
+    padding-left: 15px;
+     vertical-align: top;
+}
+.buttons .dislike{
+    background: url('images/dislike.png') center center no-repeat;
+    width:40px;
+    margin-left: -4px;
+    border-left:0;
+     vertical-align: top;
+}
+.buttons .share {
+    background: url('images/share.png') 12px center no-repeat;
+    padding-left: 31px; 
+    width:82px;
+    margin-left:5px;
+     vertical-align: top;
+}
+.buttons .arrow{
+    margin-left:5px;
+    background: url('images/down_arrow.png') center center no-repeat;
+    width:40px;
+     vertical-align: top;
+}
+#song #song-right .comment {
+    padding-top: 14px;
+}
+#song #song-right .comment img{
+    display: inline-block;
+}
+#song #song-right .comment input{
+    display: inline-block;
+    vertical-align: top;
+    height:25px;
+    color:#808080;
+    width: 238px;
+    border:1px solid #C7C7C7;
+    padding-left: 10px;
+    margin-left: 5px;
+}
+#song #song-right .comments {
+    margin-top: 18px;
+    margin-left:6px;
+}
+#song #song-right .comments img {
+    display: inline-block;
+}
+#song #song-right .comments .meta {
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 11px;
+    line-height: 18px;
+    width:238px;
+}
+#song #song-right .comments .entry {
+    margin-bottom: 18px;
+}
+#song #song-right .comments .entry:hover {
+    background: url('images/close.png') right top no-repeat;
+}
+#song #song-right .comments .meta .username{
+    font-size: 14px;
+    color:#484848;
+    display: inline-block;
+}
+#song #song-right .comments .meta .time{
+    display: inline-block;
+    vertical-align: top;
+}
+#song #song-right .comments .meta .like{
+    display: inline-block;
+    vertical-align: top;
+    width:70px;
+}
+#song #song-right .comments .meta .dislike{
+    display: inline-block;
+    vertical-align: top;
+}
+#song #song-right #comments_count, #song #song-right #show_all {
+    margin-top:10px;
+}

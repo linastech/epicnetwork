@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Index</title>
+        <link href="http://s-w.lt/media/css/scroll.css" media="screen" rel="stylesheet" type="text/css" />
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <style type="text/css">
+            @import url("style.css");
+            @import url("upload.css");
+        </style>
+
+        <script type="text/javascript" src="js/libs/jquery-1.9.0/jquery.min.js"></script> 
+        <script type="text/javascript" src="js/dd.js"></script>
+        <script src="http://s-w.lt/media/javascript/plugins/content_scroll.js" type="text/javascript"></script>
+        <script type='text/javascript'>
+            $(document).ready(function() {
+                $('#globe_location').click(function() {
+                    var stat = $("#globe_location .options").css('display');
+                    if (stat == 'none') {
+                        $("#globe_location .options").css('display', 'block');
+                    }
+                    else {
+                        $("#globe_location .options").css('display', 'none');
+                    }
+                });
+                $('#globe_peoples').click(function() {
+                    var stat = $("#globe_peoples .options").css('display');
+                    if (stat == 'none') {
+                        $("#globe_peoples .options").css('display', 'block');
+                    }
+                    else {
+                        $("#globe_peoples .options").css('display', 'none');
+                    }
+                });
+                $('.select').click(function() {
+                    var pid = $(this).attr("id");
+                    var stat = $("#"+pid+" .options").css('display');
+                    var width = $(this).css('width');
+                    width = width.replace("px","");
+                    if (stat == 'none') {
+                        $("#"+pid+" .options").css('width', parseInt(width) + parseInt(27)+"px");
+                        $("#"+pid+" .options").css('display', 'block');
+                        $("#"+pid+" .options").mCustomScrollbar();
+                    }
+                    else {
+                        $("#"+pid+" .options").css('display', 'none');
+                    }
+                });
+            });
+        </script>
+
+    </head>
+    <body>
+        <div id="first_head">
+            <div class="center headerCenter">
+                <div id="logo"></div>
+                <div id="search" >
+                    <form action="" method="get">
+                        <input type="image" src="images/search-icon.png" value="Search" />
+                        <input type="text" placeholder="Search for content, people, places and stuff" size="20" name="zoom_query">
+                    </form>
+                </div>
+                <div class="separator"></div>
+                <div id="dd_menu" >
+                    <span class="arrow_d"></span>
+                    <ul class="dropdown">
+                        <li><a href="#"><i class="icon"><img src="media/images/world-icon.png"></i>Everything</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/friends.png"></i>People</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/videos.png"></i>Hashposts</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/music.png"></i>Music</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/images.png"></i>Images &amp; Photos</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/videos.png"></i>Videos</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/music.png"></i>Threads &amp; Blog posts</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/images.png"></i>Places</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/videos.png"></i>Interest</a></li>
+                    </ul>
+                </div>
+                <div class="human-icon"></div>
+                <div class="separator"></div>
+                <div class="music-icon"></div>
+                <div class="separator"></div>
+                <div id="avatar">
+                    <img src="images/avatar.png" alt="avatar" />
+                </div>
+            </div>
+        </div>
+        <div id="player">
+            <div class="center">
+
+            </div>
+        </div>
+        <div id="chat_panel">
+            <div id="circle"></div>
+        </div>
+        <div style="width:1279px;">
+            <div id="left-menu" style="width:195px;">
+                <div class="followers">
+                    <img src="images/fol1.png">
+                    <div class="first_line">ImKingOfThePirates</div>
+                    <div class="second_line">+478 Followers today</div>
+                </div>
+                <div class="followers">
+                    <img src="images/fol2.png">
+                    <div class="first_line">Roronoa Zoro</div>
+                    <div class="second_line">+916 Followers today</div>
+                </div>
+                <div class="more">More +</div>
+                <ul>
+                    <li><a title="" href="upload" class="music icon">Upload</a></li>
+                    <li><a title="" href="music" class="music icon">Music</a></li>
+                    <li><a title="" href="images" class="images icon">Images</a></li>
+                    <li><a title="" href="videos" class="videos icon">Videos</a></li>
+                    <li><a title="" href="friends" class="friends icon">Friends</a></li>
+                    <li><a title="" href="groups" class="groups icon">Groups</a></li>
+                    <li><a title="" href="blog" class="blog icon">Blog</a></li>
+                    <li><a title="" href="forum" class="forum icon">Forum</a></li>
+                    <li><a title="" href="#" class="icon">More+</a></li>
+                </ul>
+            </div>
+            <div id="mid" style="margin-left: 120px;">
+                <div id="upload-step3">
+                    <div class="header">
+                        <img src="images/img_step3.png" alt="Step3" class="song"/>
+                        <div class="title">Luffy - Baka Song.mp3</div>
+                        <div class="url">http://epicnetwork.com/track8Ei6b</div>
+                        <div class="upload">Uploading...</div>
+                        <div class="upload_bar">
+                            <img src="images/upload/upload_bar.png" alt="upload_bar" />
+                        </div>
+                        <div class="time_left">64% (51 secs)left</div>
+                    </div>
+                    <div class="menu">
+                        <a href="#" class="active">Info</a>
+                        <a href="#">Settings</a>
+                        <a href="#">Monetization options</a>
+                        <a href="#">Connect</a>
+                    </div>
+                    <div class="meta border-bottom">
+                        <form>
+                            <input type="text" name="title" value="Track Title">
+                            <textarea name="description">Description</textarea>
+                            <div id="keywords">
+                                <span>Kon</span>
+                                <span>Bleach</span>
+                                <span>Once Piece</span>
+                                <span>Anime</span>
+
+                            </div>
+                            <div id="search">
+                                <span>Dubstep</span>
+                                <span>Drumstep</span>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="additional">
+                        <input type="text" class="autocmpl" value="+Add location" />
+                        <div class="globe" id="globe_location">
+                            <div class="options upload-options">
+                                <span>Public</span>
+                                <span>Friends</span>
+                                <span>Only Me</span>
+                            </div>
+                        </div>
+                        <input type="text" class="autocmpl autocomple-peoples" value="+Add people you were with" />
+                        <div class="globe" id="globe_peoples">
+                            <div class="options  upload-options">
+                                <span>Public</span>
+                                <span>Friends</span>
+                                <span>Only Me</span>
+                            </div>
+                        </div>
+                        <div style="margin-top:11px;">
+                            <div style="display:inline-block; width:125px; color:#838383">
+                            When was the track created?
+                            </div>
+                            <div class="select" id="year" style="width:35px;">
+                                <span class="value">2013</span>
+                                <div class="options">
+                                    <span>---</span>
+                                    <span>2013</span>
+                                    <span>2012</span>
+                                    <span>2011</span>
+                                    <span>2010</span>
+                                    <span>2009</span>
+                                    <span>2008</span>
+                                    <span>2007</span>
+                                    <span>2006</span>
+                                </div>
+                            </div>
+                            <div class="select" id="month" style="width:78px;">
+                                <span class="value">January</span>
+                                <div class="options">
+                                    <span>January</span>
+                                    <span>February</span>
+                                    <span>Mart</span>
+                                    <span>April</span>
+                                    <span>May</span>
+                                    <span>June</span>
+                                    <span>July</span>
+                                    <span>Augustas</span>
+                                    <span>September</span>
+                                    <span>October</span>
+                                    <span>November</span>
+                                    <span>December</span>
+                                   
+                                </div>
+                            </div>
+                            <div class="select" id="day" style="width:24px;">
+                                <span class="value">1</span>
+                                <div class="options">
+                                    <span>2</span>
+                                    <span>3</span>
+                                    <span>4</span>
+                                    <span>5</span>
+                                    <span>6</span>
+                                    <span>7</span>
+                                    <span>8</span>
+                                    <span>9</span>
+                                    <span>10</span>
+                                </div>
+                            </div>
+                            + Add Hour
+                        </div>
+                    </div>
+                    <div class="upload_footer">
+                        <input type="button" class="button cancel" value="Cancel" />
+                        <input class="button" type="button" value="Save" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

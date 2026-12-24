@@ -1,0 +1,1 @@
+<h4 style="font-weight: 700;font-family: Arial;text-align: center;margin-top: 50px;">Please check your email for confirmation link</h4>

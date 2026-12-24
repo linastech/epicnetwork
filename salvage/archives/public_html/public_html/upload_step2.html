@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Index</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <style type="text/css">
+            @import url("style.css");
+            @import url("upload.css");
+        </style>
+        <link href="http://s-w.lt/media/css/scroll.css" media="screen" rel="stylesheet" type="text/css" />
+        <script type="text/javascript" src="js/libs/jquery-1.9.0/jquery.min.js"></script> 
+        <script type="text/javascript" src="js/dd.js"></script>
+        <script src="http://s-w.lt/media/javascript/plugins/content_scroll.js" type="text/javascript"></script>
+        <script type='text/javascript'>
+            var bar_generated = false;
+            $(document).ready(function() {
+                enableSelectBoxes();
+                ;
+            });
+
+            function enableSelectBoxes() {
+                $('div.upload-selectBox').each(function() {
+                    $(this).children('span.selected').html($(this).children('div.selectOptions').children('span.selectOption:first').html());
+                    $(this).attr('value', $(this).children('div.selectOptions').children('span.selectOption:first').attr('value'));
+
+                    $(this).children('span.selected,span.selectArrow').click(function() {
+                        if ($(this).parent().children('div.selectOptions').css('display') == 'none') {
+                            $(this).parent().children('div.selectOptions').css('display', 'block');
+                            if (bar_generated == false) {
+                                $(".selectOptions").mCustomScrollbar();
+                                bar_generated = true;
+                            }
+
+                        }
+                        else
+                        {
+                            $('.selectOptions').css('display', 'none');
+                        }
+                    });
+
+                    $(this).find('span.selectOption').click(function() {
+                        $('.selectOptions').css('display', 'none');
+                        $(this).closest('div.selectBox').attr('value', $(this).attr('value'));
+                        $(this).parent().siblings('span.selected').html($(this).html());
+                    });
+                });
+            }//-->
+        </script>
+
+    </head>
+    <body>
+        <div id="first_head">
+            <div class="center headerCenter">
+                <div id="logo"></div>
+                <div id="search" >
+                    <form action="" method="get">
+                        <input type="image" src="images/search-icon.png" value="Search">
+                        <input type="text" placeholder="Search for content, people, places and stuff" size="20" name="zoom_query">
+                    </form>
+                </div>
+                <div class="separator"></div>
+                <div id="dd_menu" >
+                    <span class="arrow_d"></span>
+                    <ul class="dropdown">
+                        <li><a href="#"><i class="icon"><img src="media/images/world-icon.png"></i>Everything</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/friends.png"></i>People</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/videos.png"></i>Hashposts</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/music.png"></i>Music</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/images.png"></i>Images &amp; Photos</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/videos.png"></i>Videos</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/music.png"></i>Threads &amp; Blog posts</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/images.png"></i>Places</a></li>
+                        <li><a href="#"><i class="icon"><img src="media/images/videos.png"></i>Interest</a></li>
+                    </ul>
+                </div>
+                <div class="human-icon"></div>
+                <div class="separator"></div>
+                <div class="music-icon"></div>
+                <div class="separator"></div>
+                <div id="avatar">
+                    <img src="images/avatar.png" alt="avatar" />
+                </div>
+            </div>
+        </div>
+        <div id="player">
+            <div class="center">
+
+            </div>
+        </div>
+        <div id="chat_panel">
+            <div id="circle"></div>
+        </div>
+        <div style="width:1125px;">
+            <div id="left-menu">
+                <div class="followers">
+                    <img src="images/fol1.png">
+                    <div class="first_line">ImKingOfThe</div>
+                    <div class="second_line">+478 Followers today</div>
+                </div>
+                <div class="followers">
+                    <img src="images/fol2.png">
+                    <div class="first_line">Roronoa Zor</div>
+                    <div class="second_line">+916 Followers today</div>
+                </div>
+                <div class="more">More +</div>
+                <ul>
+                    <li><a title="" href="upload" class="music icon">Upload</a></li>
+                    <li><a title="" href="music" class="music icon">Music</a></li>
+                    <li><a title="" href="images" class="images icon">Images</a></li>
+                    <li><a title="" href="videos" class="videos icon">Videos</a></li>
+                    <li><a title="" href="friends" class="friends icon">Friends</a></li>
+                    <li><a title="" href="groups" class="groups icon">Groups</a></li>
+                    <li><a title="" href="blog" class="blog icon">Blog</a></li>
+                    <li><a title="" href="forum" class="forum icon">Forum</a></li>
+                    <li><a title="" href="#" class="icon">More+</a></li>
+                </ul>
+            </div>
+            <div id="mid">
+                <div id="upload-step2">
+                    <p id="select_string">Select page you want to upload your content to</p>
+                    <div class='upload-selectBox'>
+                        <span class='selected'></span>
+                        <span class='selectArrow'>&#9660</span>
+                        <div class="selectOptions">
+
+                            <span class="selectOption" value="Option 1">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 1</span>
+                            </span>
+                            <span class="selectOption" value="Option 2">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 2</span>
+                            </span>
+                            <span class="selectOption" value="Option 3">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 3</span>                            
+                            </span>
+                            <span class="selectOption" value="Option 3">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 4</span>                            
+                            </span>
+                            <span class="selectOption" value="Option 3">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 5</span>                            
+                            </span>
+                            <span class="selectOption" value="Option 3">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 6</span>                            
+                            </span>
+                            <span class="selectOption" value="Option 3">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 7</span>                            
+                            </span>
+                            <span class="selectOption" value="Option 3">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 8</span>                            
+                            </span>
+                            <span class="selectOption" value="Option 3">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 9</span>                            
+                            </span>
+                            <span class="selectOption" value="Option 3">
+                                <img alt="avatar" src="images/upload/select_img.png" style="position:absolute; ">
+                                <span class="text">Option 10</span>                            
+                            </span>
+                        </div>
+                    </div>
+                    <input type="button" class="button" value="Upload" />
+                </div>
+
+            </div>
+        </div>
+    </body>
+</html>

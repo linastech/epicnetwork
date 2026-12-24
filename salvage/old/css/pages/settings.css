@@ -1,0 +1,205 @@
+.settings_content_container{
+	width: 80%;
+	position: relative;
+	overflow: hidden;
+	margin-left: 2%;
+}
+
+.settings_header{
+	margin:20px;
+	width:100%;
+	height:60px;
+}
+
+.settings_header h3{
+	float:left;
+}
+
+.settings_header a{
+	float: left;
+	margin-top: 8px;
+	margin-left: 30px;
+	display:block;
+}
+
+.settings_clear{
+	overflow: hidden;
+	padding-bottom: 2px;
+}
+
+.settings_date_wrapper{
+	height: 32px;
+}
+
+.settings_save {
+	width: 66px;
+	height: 29px;
+	background: url("../../images/main_sprite.png") -324px -203px;
+	cursor: pointer;
+	float: right;
+	margin-top: 50px;
+}
+
+.settings_cancel{
+	float: right;
+	cursor: pointer;
+	color: #868484;
+	display: block;
+	padding: 5px 20px 0px 0px;
+	margin-top: 50px;
+}
+
+label{
+	margin-bottom:10px;
+	margin-top:20px;
+	font-size:13px;
+}
+
+input, textarea{
+	width:96.6%;
+	padding-left:3%;
+}
+
+/* ---------------- Overview -------------- */
+
+.settings_overview_leftc, .settings_overview_middlec, .settings_overview_rightc{
+	float: left;
+}
+
+.settings_overview_middlec input, .settings_overview_rightc input{
+	color: #757575;
+}
+
+.settings_overview_leftc{
+	width:15%;
+}
+
+.settings_overview_leftc img{width:100%;}
+
+.settings_profile_picture{
+	position: relative;
+	height: 25px;
+	width: 100%;
+	border: 1px solid #C3C3C3;
+	overflow: hidden;
+	margin-top: 20px;
+}
+
+.settings_upload_browse{
+	text-align: left;
+	margin-left: 10px;
+	color: #757575;
+}
+
+.first_name{
+	width:45%;
+	margin-right:2%;
+	float: left;
+	color: #757575;
+}
+
+.last_name{
+	width:45%;
+	float: right;
+	color: #757575;
+}
+
+.settings_password{
+	width: 45%;
+}
+
+
+.settings_gender_female{	
+	float: left;
+	width: 46%;
+	height: 22px;
+	cursor: pointer;
+	border: 1px solid #c3c3c3;
+	padding-left: 2%;
+	color: #878787;
+	padding-top: 7px;
+	position: relative;
+}
+
+.settings_gender_male{
+	float: right;
+	width: 46%;
+	height: 22px;
+	border: 1px solid #c3c3c3;
+	padding-left: 2%;
+	cursor: pointer;
+	color: #878787;
+	padding-top: 7px;
+	position: relative;
+}
+
+.register_bubble{
+	background: url(../../images/main_sprite.png) -188px -278px;
+	width: 11px;
+	height: 11px;
+	position: absolute;
+	right: 9px;
+	top: 10px;
+}
+
+.settings_gender_male.active .register_bubble, .settings_gender_female.active .register_bubble{
+	background-position: -201px -278px !important;
+}
+
+.settings_gender_female:hover, .settings_gender_male:hover{background: #fff;}
+
+.settings_gender_female.active{background: #ff468c; color: #ffffff; }
+.settings_gender_male.active{background: #008aff; color: #ffffff; }
+
+.settings_birth_day{
+	float: left;
+}
+
+.settings_birth_month{
+	margin-left: 3.1%;
+	float: left;
+}
+
+.settings_birth_year{
+	margin-left: 3.1%;
+	float: left;
+}
+
+.settings_interests{
+	border: 1px solid #C4C4C4;
+	margin-bottom: 15px;
+	height: 31px;
+	width: 100%;
+}
+
+.settings_close_account_container{
+	margin-top: 30px;
+	margin-bottom: 40px;
+}
+
+.settings_close_account_container a{
+	display: block;
+	margin-bottom: 10px;
+}
+
+.settings_overview_middlec{
+	width:35%;
+	margin-left:3%;
+}
+
+.settings_overview_rightc{
+	width:35%;
+	margin-left:6%;
+	padding-top: 79px;
+}
+
+.description{
+	height:100px;
+	resize:none;
+}
+
+
+/* This rule indicates that css has been applied */
+.dummy_settings{
+	display: none;
+}

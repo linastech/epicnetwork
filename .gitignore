@@ -1,0 +1,9 @@
+node_modules
+.next
+.pglite
+salvage/_raw
+public/uploads/*
+!public/uploads/.gitkeep
+*.log
+.DS_Store
+*.tsbuildinfo

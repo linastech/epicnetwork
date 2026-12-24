@@ -1,0 +1,91 @@
+.new_message_header{
+	margin: 30px 0% 0% 2%;
+	overflow: hidden;
+}
+
+h3{
+	float:left;
+	font-size:19px;
+}
+
+.new_message_header a{
+	margin-top:6px;
+	float:left;
+	margin-left:15px;
+	font-size:12px;	
+}
+
+.new_message_header a:hover{text-decoration:underline; }
+
+.new_message_username{
+	width: 67%;
+	margin: 20px 0px 0px 2%;
+	padding-left: 7px;
+	color: #757575;
+}
+
+.new_message_textarea{
+	padding:10px 10px 10px 10px;
+	color:#757575;
+	height:300px;
+	resize: none;
+	width: 66%;
+	margin: 10px 0px 0px 2%;
+}
+
+.new_message_footer{
+	width: 67%;
+	margin: 10px 0px 0px 2%;
+	padding-left: 10px;
+}
+
+.new_message_footer .send{
+	width:101px;
+	height:33px;
+	background:url(../../images/new_message/send.png);
+	float:right;
+	cursor:pointer;
+}
+
+.new_message_footer .send:hover{
+	background:url(../../images/new_message/send_hover.png);
+}
+
+.new_message_footer .send:active{
+	background:url(../../images/new_message/send_active.png);
+}
+
+.new_message_footer .cancel{
+	float: right;
+	margin-top: 10px;
+	margin-right: 22px;
+	color:#767474;
+	cursor:pointer;
+}
+
+.new_message_footer .cancel:hover{
+	text-decoration: underline;
+}
+
+.new_message_footer .attach{
+	width: 10px;
+	height: 14px;
+	background: url(../../images/main_sprite.png) -130px -229px;
+	cursor: pointer;
+}
+
+.new_message_footer .attach:hover{background:url(../../images/main_sprite.png) -141px -229px;}
+.new_message_footer .attach:active{background:url(../../images/main_sprite.png) -153px -229px;}
+
+.new_message_notification{
+	display: block;
+	clear: both;
+	text-align: right;
+	margin-top: 31px;
+}
+
+
+/* This rule indicates that css has been applied */
+.dummy_write-message-to{
+	display: none;
+}

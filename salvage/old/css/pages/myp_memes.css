@@ -1,0 +1,32 @@
+
+/*content*/
+.myp_content_ulcontainer{
+	width: 102%;
+	overflow: hidden;
+}
+
+.myp_content_ulcontainer .myp_memes_listitem{
+	display: inline-block;
+	margin-right: 1.1%;
+	width: 18%;
+	margin-bottom: 30px;
+}
+
+.myp_content_ulcontainer .myp_memes_listitem img{
+	width: 100%;
+	position: absolute;
+	left: 0px;
+	top: 0px;
+}
+
+.memes_list_image_container{
+	height:109px;
+	overflow:hidden;
+	position: relative;
+	float:none !important; 
+}
+
+.myp_meme_title{
+	margin-top: 10px;
+	font-weight: 700;
+}

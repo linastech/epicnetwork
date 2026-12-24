@@ -1,0 +1,37 @@
+.board_settings_buttons{
+	position: absolute;
+	right: 0px;
+	bottom: 48px;
+}
+
+.board_settings_save{
+	width: 66px;
+	height: 29px;
+	background: url("../../images/main_sprite.png") -324px -203px;
+	cursor: pointer;
+	float:right;
+}
+
+.board_settings_save:hover{background-position: -392px -203px;;}
+.board_settings_save:active{background-position: -459px -203px;;}
+
+.board_settings_cancel{
+	float: left;
+	cursor: pointer;
+	color: #868484;
+	display: block;
+	padding: 8px 20px 0px 0px;
+}
+
+.board_settings_cancel:hover{text-decoration:underline;}
+
+.board_settings_success{
+	float: left;
+	margin-top: 8px;
+	margin-right: 30px;
+	display:none;
+}
+
+.boad_settings_content .swm_select_open_button .swm_select_button_arrow{
+	right:13px !important;
+}

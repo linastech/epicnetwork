@@ -1,0 +1,288 @@
+* {
+    outline:none;
+}
+body {
+    margin:0;
+    padding:0;
+    font-family: Tahoma,Arial,Helvetica,sans-serif;
+    font-size: 12px;
+}
+form, input, div, span, ul, li {
+    margin:0;
+    
+}
+input, textarea {
+    font-family: Tahoma,Arial,Helvetica,sans-serif;
+    font-size:12px;
+}
+
+.empty {
+    font-size:0;
+}
+.center {
+    padding-right: 100px;
+    width:954px;
+}
+.headerCenter {
+    width:1000px;
+    padding-right: 0;
+    padding-left: 335px
+}
+#first_head {
+    background: #3B3B3B;
+    height:40px;
+    width:100%;
+    display: block; 
+}
+#first_head #logo {
+    background: url("images/logo.png") center 12px no-repeat;
+    width:97px;
+    height:40px;
+    margin-right: 85px;
+    float:left;
+}
+#first_head #search {
+    float:left;
+    background: url("images/separator.png") 0 10px no-repeat;
+    height:22px;
+    padding-top:10px;
+    padding-left:13px;
+    vertical-align: top;
+    width:537px;
+    
+}
+#first_head #search input[type=image] { 
+    padding-top: 1px;
+}
+#first_head #search input[type=text] {
+    color:#C5C5C5;
+    background: transparent;
+    border:0;
+    width:450px;
+    margin-left: 9px;
+    vertical-align: top;
+
+    
+}
+input.button {
+    background: #FFF;
+    border: 1px solid #C7C7C7;
+    padding: 0;
+    width: 76px;
+    height: 34px;
+    color:#808080;
+    font-size:12px;
+   cursor:pointer;
+}
+input.button:hover {
+    background-color: #ebebeb;
+}
+.mCenter {
+    margin: 0 auto;
+}
+.block {
+    display:block
+}
+.separator {
+    float:left;
+    background: url("images/separator.png") 0 10px no-repeat;
+    height:22px;
+    padding-top:12px;
+    vertical-align: top;
+    width: 1px;
+    font-size: 0;
+}
+#first_head .human-icon {
+    float:left;
+    background: url("images/human-icon.png") 0 11px no-repeat;
+    height:22px;
+    width:21px;
+    padding-top:12px;
+    vertical-align: top;
+    margin-right: 12px;
+    margin-left:97px;
+}
+#first_head .music-icon {
+    float:left;
+    background: url("images/music-icon.png") 0 11px no-repeat;
+    height:22px;
+    width:13px;
+    margin-left: 12px;
+    padding-top:12px;
+    vertical-align: top;
+    margin-right: 13px;
+}
+#first_head #dd_menu {
+    float:left;
+    background: url("images/world-icon.png") 0 12px no-repeat;
+    height:22px;
+    padding-top:12px;
+    vertical-align: top;
+    width: 19px;
+    padding-left: 8px;
+    margin-left:9px;
+    cursor: pointer;
+}
+#first_head #avatar {
+    float:left;
+    background: url("images/arrow_b.png") 38px 17px no-repeat;
+    vertical-align: top;
+    margin-left: 14px;
+    padding-top: 8px;
+    height:25px;
+    width: 47px;
+    cursor: pointer;
+}
+#first_head #dd_menu ul.dropdown {
+    background: none repeat scroll 0 0 white;
+    border: 1px solid #C2C2C2;
+    border-radius: 7px 7px 7px 7px;
+    font-weight: normal;
+    left: 0;
+    list-style: none outside none;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    right: 0;
+    top: 29px;
+    transition: all 0.5s ease-in 0s;
+    width: 200px;
+}
+#first_head #dd_menu ul.active{
+    opacity: 1;
+    pointer-events: auto;
+}
+#first_head #dd_menu .arrow_d {
+    background: url("images/arrow_b.png") 0 5px no-repeat;
+    width:9px;
+    height:10px;
+    margin-left:10px;
+    display: block;
+    vertical-align: top;
+}
+#player {
+    display:none;
+    background:#545454;
+    height:32px;
+}
+#mid {
+    width:954px;
+    min-height:500px;
+    display: inline-block;
+    vertical-align: top;
+    margin-left:10px;
+}
+/** LEFT MENU **/
+#left-menu {
+    height: 100%;
+    overflow: hidden;
+    display:inline-block;
+    width:156px;
+    margin-top:32px;
+}
+#left-menu .followers {
+    padding-left: 17px;
+    overflow: auto;
+    margin-bottom:14px;
+}
+#left-menu .followers img {
+    width: 43px;
+    height: 43px;
+    margin-right: 11px;
+    float:left;
+}
+#left-menu .followers .first_line {
+    margin-top:3px;
+    color:#4a4a4a;
+    font-size: 14px;
+    
+}
+#left-menu .followers .second_line {
+    margin-top:3px;
+    color:#848484;
+    font-size:12px;
+}
+#left-menu .more {
+    padding-left: 17px;
+    color:#757575;
+    margin-bottom: 15px;
+}
+#left-menu ul {
+    left: 0;
+    list-style: none outside none;
+    margin: 0;
+    padding: 0;
+    top: 170px;
+    width: 156px;
+}
+#left-menu ul li a.icon {
+    background-position: 20px center;
+    background-repeat: no-repeat;
+    border-radius: 0 5px 5px 0;
+    color: #848484;
+    display: block;
+    padding: 15px 0 15px 50px;
+    text-decoration: none;
+}
+/** LEFT MENU ICONS **/
+#left-menu ul li a.music {
+    background-image: url('images/menu/music.png');
+}
+#left-menu ul li a.images {
+    background-image: url('images/menu/images.png');
+}
+#left-menu ul li a.videos {
+    background-image: url('images/menu/videos.png');
+}
+#left-menu ul li a.friends {
+    background-image: url('images/menu/friends.png');
+}
+#left-menu ul li a.groups {
+    background-image: url('images/menu/groups.png');
+}
+#left-menu ul li a.blog {
+    background-image: url('images/menu/blog.png');
+}
+#left-menu ul li a.forum {
+    background-image: url('images/menu/forum.png');
+}
+#left-menu ul li.current a.icon, #left-menu ul li a.icon:hover {
+    background-color: #B0B0B0;
+    color: #FFFFFF;
+}
+#left-menu ul li.current a.music, #left-menu ul li a.music:hover {
+    background-image: url("images/menu/music-hover.png");
+}
+#left-menu ul li.current a.images, #left-menu ul li a.images:hover {
+    background-image: url("images/menu/images-hover.png");
+}
+#left-menu ul li.current a.videos, #left-menu ul li a.videos:hover {
+    background-image: url("images/menu/videos-hover.png");
+}
+#left-menu ul li.current a.friends, #left-menu ul li a.friends:hover {
+    background-image: url("images/menu/friends-hover.png");
+}
+#left-menu ul li.current a.groups, #left-menu ul li a.groups:hover {
+    background-image: url("images/menu/groups-hover.png");
+}
+#left-menu ul li.current a.blog, #left-menu ul li a.blog:hover {
+    background-image: url("images/menu/blog-hover.png");
+}
+#left-menu ul li.current a.forum, #left-menu ul li a.forum:hover {
+    background-image: url("images/menu/forum-hover.png");
+}
+/** END LEFT MENU **/
+/** CHAT **/
+#chat_panel {
+    position:absolute;
+    min-height: 500px;
+    min-width: 150px;
+    right:0;
+    top:250px;
+}
+#chat_panel #circle {
+    background: url('images/circle.png') no-repeat;
+    width:123px;
+    height:119px;
+}
+/** END CHAT **/
