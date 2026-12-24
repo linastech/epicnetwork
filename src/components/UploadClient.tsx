@@ -36,6 +36,7 @@ export function UploadClient({ error, notice }: { error?: string; notice: string
         {error === "required" && <p className="hint bad">Title and artist are required</p>}
         {error === "type" && <p className="hint bad">That file type is not allowed</p>}
         {error === "size" && <p className="hint bad">That file is too large</p>}
+        {error === "limit" && <p className="hint bad">You have reached the upload limit</p>}
         <div className="upload-choice">
           <label>
             Select your files

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { csrfOk, getSessionUser } from "@/lib/auth";
 import { sql } from "@/lib/db";
-import { storeUpload } from "@/lib/media";
+import { MAX_MEMES_PER_USER, storeUpload } from "@/lib/media";
 import { activity } from "@/lib/site";
 
 export async function POST(request: Request) {
@@ -11,6 +11,10 @@ export async function POST(request: Request) {
   const f = await request.formData();
   const title = String(f.get("title") || "").trim();
   if (!title) return NextResponse.redirect(new URL("/upload?e=required", request.url), 303);
+  const mine = await sql<{ c: string }>("select count(*)::text as c from memes where user_id = $1", [me.id]);
+  if (Number(mine[0]?.c ?? 0) >= MAX_MEMES_PER_USER) {
+    return NextResponse.redirect(new URL("/upload?e=limit", request.url), 303);
+  }
   const file = f.get("file") as File | null;
   let image = "";
   if (file && file.size > 0) {

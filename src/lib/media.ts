@@ -3,6 +3,9 @@ import { sql } from "./db";
 
 export const MAX_AUDIO_BYTES = 10 * 1024 * 1024;
 export const MAX_IMAGE_BYTES = 5 * 1024 * 1024;
+export const MAX_MEDIA_FILES = 400;
+export const MAX_TRACKS_PER_USER = 40;
+export const MAX_MEMES_PER_USER = 40;
 
 const NAME = /^[a-f0-9]{32}\.(wav|mp3|ogg|jpg|png|gif|webp)$/;
 
@@ -75,9 +78,11 @@ function asBytes(value: unknown): Uint8Array | null {
 export async function storeUpload(
   file: File,
   kind: Kind,
-): Promise<{ ok: true; url: string; mime: string } | { ok: false; error: "type" | "size" }> {
+): Promise<{ ok: true; url: string; mime: string } | { ok: false; error: "type" | "size" | "limit" }> {
   const max = kind === "audio" ? MAX_AUDIO_BYTES : MAX_IMAGE_BYTES;
   if (file.size <= 0 || file.size > max) return { ok: false, error: "size" };
+  const stored = await sql<{ c: string }>("select count(*)::text as c from media_files");
+  if (Number(stored[0]?.c ?? 0) >= MAX_MEDIA_FILES) return { ok: false, error: "limit" };
   const buf = new Uint8Array(await file.arrayBuffer());
   const sniffed = sniffMedia(buf);
   if (!sniffed || sniffed.kind !== kind) return { ok: false, error: "type" };

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { csrfOk, getSessionUser } from "@/lib/auth";
 import { sql } from "@/lib/db";
-import { storeUpload } from "@/lib/media";
+import { MAX_TRACKS_PER_USER, storeUpload } from "@/lib/media";
 import { activity } from "@/lib/site";
 import { httpUrl, safeHref } from "@/lib/urls";
 
@@ -15,6 +15,10 @@ export async function POST(request: Request) {
   const title = String(f.get("title") || "").trim() || fullTitle;
   if (!fullTitle || !artist || !title) {
     return NextResponse.redirect(new URL("/upload?e=required", request.url), 303);
+  }
+  const mine = await sql<{ c: string }>("select count(*)::text as c from tracks where user_id = $1", [me.id]);
+  if (Number(mine[0]?.c ?? 0) >= MAX_TRACKS_PER_USER) {
+    return NextResponse.redirect(new URL("/upload?e=limit", request.url), 303);
   }
   const file = f.get("file") as File | null;
   const art = f.get("artwork") as File | null;
