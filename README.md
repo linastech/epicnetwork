@@ -13,7 +13,7 @@ npm run dev
 
 Open http://localhost:3000
 
-Create your own account to use the control panel; change a password from Settings. The optional `demo` user takes its password from the `SAMPLE_PASSWORD` environment variable when that is set.
+The control panel is only for you, the site owner, after you sign in. Change a password from Settings. The optional `demo` user takes its password from the `SAMPLE_PASSWORD` environment variable when that is set.
 
 Local data lives in `.pglite/` (Postgres when published with `cursor-app.json`).
 

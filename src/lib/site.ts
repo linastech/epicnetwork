@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { redirect } from "next/navigation";
 import { getSessionUser, type SessionUser } from "./auth";
 import { sql } from "./db";
+import { viewerIsOwner } from "./owner";
 export { GENRES, KEYS, COUNTRIES, MEME_CATS, REPORT_REASONS, ALPHA } from "./constants";
 
 export async function requireUser(): Promise<SessionUser> {
@@ -13,7 +14,7 @@ export async function requireUser(): Promise<SessionUser> {
 
 export async function requireStaff(): Promise<SessionUser> {
   const me = await requireUser();
-  if (!me.is_staff) redirect("/");
+  if (!(await viewerIsOwner())) redirect("/");
   return me;
 }
 

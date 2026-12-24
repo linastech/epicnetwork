@@ -2,6 +2,7 @@ import "./globals.css";
 import { Shell } from "@/components/Shell";
 import { getSessionUser } from "@/lib/auth";
 import { sql } from "@/lib/db";
+import { viewerIsOwner } from "@/lib/owner";
 import { ensureSeed } from "@/lib/seed";
 
 export const dynamic = "force-dynamic";
@@ -13,6 +14,7 @@ export const metadata = {
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   await ensureSeed();
+  await viewerIsOwner();
   const me = await getSessionUser();
   let unread = 0;
   if (me) {

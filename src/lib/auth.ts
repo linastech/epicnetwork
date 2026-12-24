@@ -1,6 +1,7 @@
 import { cookies } from "next/headers";
 import { createHash, randomBytes, scryptSync, timingSafeEqual } from "node:crypto";
 import { sql } from "./db";
+import { viewerIsOwner } from "./owner";
 import { ensureSeed } from "./seed";
 
 export type SessionUser = {
@@ -67,6 +68,7 @@ export async function getSessionUser(): Promise<SessionUser | null> {
   const user = rows[0] ?? null;
   if (user) {
     await sql("update users set last_activity = now() where id = $1", [user.id]);
+    user.is_staff = await viewerIsOwner();
   }
   return user;
 }

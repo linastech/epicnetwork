@@ -1,20 +1,18 @@
 import { NextResponse } from "next/server";
 import { csrfOk, getSessionUser } from "@/lib/auth";
 import { sql } from "@/lib/db";
+import { viewerIsOwner } from "@/lib/owner";
 import { safeHref } from "@/lib/urls";
 
 export async function POST(request: Request) {
   if (!csrfOk(request)) return NextResponse.json({ error: "csrf" }, { status: 403 });
   const me = await getSessionUser();
-  if (!me?.is_staff) return NextResponse.json({ error: "staff" }, { status: 403 });
+  if (!me || !(await viewerIsOwner(request))) return NextResponse.json({ error: "staff" }, { status: 403 });
   const f = await request.formData();
   const action = String(f.get("action") || "");
 
   if (action === "hide-user") {
     await sql("update users set hidden = not hidden where id = $1", [Number(f.get("id"))]);
-  }
-  if (action === "staff") {
-    await sql("update users set is_staff = not is_staff where id = $1", [Number(f.get("id"))]);
   }
   if (action === "feature-track") {
     await sql("update tracks set featured = not featured where id = $1", [Number(f.get("id"))]);

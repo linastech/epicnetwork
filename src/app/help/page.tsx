@@ -5,7 +5,7 @@ export default function Page() {
     <div className="legal">
       <h3>Help</h3>
       <p>
-        Create an account to use the control panel. Change your password from{" "}
+        The control panel is only for you, the site owner, after you sign in. Change your password from{" "}
         <Link href="/settings/overview">Settings</Link>.
       </p>
       <ul>

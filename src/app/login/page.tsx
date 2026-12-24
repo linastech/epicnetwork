@@ -14,7 +14,7 @@ export default async function LoginPage({
         <p>Listen to music from various record labels and artists</p>
         <p>Chat with friends and follow other people.</p>
         <p>Discover new music and art!</p>
-        <p className="sample">Create your own account to use the control panel, or sign in if you already have one.</p>
+        <p className="sample">The control panel is only for you, the site owner, after you sign in.</p>
       </div>
       <form className="form" action="/api/auth/login" method="post">
         <h3>Sign In</h3>
