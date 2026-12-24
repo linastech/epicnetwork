@@ -1,5 +1,7 @@
+import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import { createSession, csrfOk, hashPassword, passwordIssues } from "@/lib/auth";
+import { takeCaptcha } from "@/lib/captcha";
 import { sql } from "@/lib/db";
 import { ensureSeed } from "@/lib/seed";
 
@@ -22,7 +24,6 @@ export async function POST(request: Request) {
   const gender = String(f.get("gender") || "");
   const location = String(f.get("location") || "");
   const captcha = String(f.get("captcha") || "");
-  const captchaOk = String(f.get("captcha_ok") || "");
   const terms = String(f.get("terms") || "");
   const news = String(f.get("newsletter") || "") === "on";
   const day = String(f.get("date_day") || "1");
@@ -48,7 +49,10 @@ export async function POST(request: Request) {
   if (password !== repeat) return fail(request, "match");
   if (!gender) return fail(request, "gender");
   if (!terms) return fail(request, "terms");
-  if (captcha !== captchaOk) return fail(request, "captcha");
+  const jar = await cookies();
+  const captchaId = jar.get("en_captcha")?.value;
+  if (!(await takeCaptcha(captchaId, captcha))) return fail(request, "captcha");
+  jar.set("en_captcha", "", { httpOnly: true, path: "/", maxAge: 0 });
 
   const birthday = `${year}-${months[month] || "01"}-${day.padStart(2, "0")}`;
   const hue = (username.charCodeAt(0) * 37) % 360;

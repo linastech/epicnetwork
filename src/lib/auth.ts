@@ -62,7 +62,7 @@ export async function getSessionUser(): Promise<SessionUser | null> {
             u.gender, u.location, u.description, u.is_staff, u.birthday::text as birthday, t.expires_at
      from user_tokens t join users u on u.id = t.user_id
      where t.token = $1 and t.expires_at > now() and u.hidden = false`,
-    [token],
+    [shaToken(token)],
   );
   const user = rows[0] ?? null;
   if (user) {
@@ -75,7 +75,7 @@ export async function createSession(userId: number) {
   const token = randomBytes(24).toString("hex");
   await sql(
     "insert into user_tokens (user_id, token, expires_at) values ($1,$2, now() + interval '30 days')",
-    [userId, token],
+    [userId, shaToken(token)],
   );
   const jar = await cookies();
   jar.set(COOKIE, token, {
@@ -90,7 +90,7 @@ export async function createSession(userId: number) {
 export async function destroySession() {
   const jar = await cookies();
   const token = jar.get(COOKIE)?.value;
-  if (token) await sql("delete from user_tokens where token = $1", [token]);
+  if (token) await sql("delete from user_tokens where token = $1", [shaToken(token)]);
   jar.set(COOKIE, "", { httpOnly: true, path: "/", maxAge: 0 });
 }
 

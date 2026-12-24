@@ -10,14 +10,14 @@ const countries = [
   "Lithuania","United Kingdom","United States","Germany","France","Canada","Japan","Turkey","Brazil","Australia","Internet",
 ];
 
-export function RegisterForm({ captcha }: { captcha: string }) {
+export function RegisterForm() {
   const [nick, setNick] = useState("");
   const [link, setLink] = useState("");
   const [email, setEmail] = useState("");
   const [pass, setPass] = useState("");
   const [rep, setRep] = useState("");
   const [gender, setGender] = useState("");
-  const [code, setCode] = useState(captcha);
+  const [captchaSrc, setCaptchaSrc] = useState("/api/captcha");
   const arts = useMemo(
     () => Array.from({ length: 8 }, (_, i) => `hsl(${i * 40} 70% 45%)`),
     [],
@@ -88,10 +88,9 @@ export function RegisterForm({ captcha }: { captcha: string }) {
       <select name="location">{countries.map((c) => <option key={c}>{c}</option>)}</select>
       <label>Robot or Human?</label>
       <div className="captcha">
-        <div className="code">{code}</div>
-        <input name="captcha" placeholder="Enter the characters you see." />
-        <input type="hidden" name="captcha_ok" value={code} />
-        <button type="button" onClick={() => setCode(String(Math.floor(1000 + Math.random() * 9000)))}>
+        <img src={captchaSrc} alt="" width={120} height={48} />
+        <input name="captcha" placeholder="Enter the characters you see." autoComplete="off" />
+        <button type="button" onClick={() => setCaptchaSrc(`/api/captcha?${Date.now()}`)}>
           Replay
         </button>
       </div>

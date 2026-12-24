@@ -13,14 +13,26 @@ export async function POST(request: Request) {
   if (!userId || userId === me.id) return NextResponse.json({ error: "bad" }, { status: 400 });
 
   if (action === "accept") {
-    await sql(
-      "update relations set status = 1 where type = 'friend' and related_to = $1 and user_id = $2",
+    const pending = await sql<{ id: number }>(
+      "select id from relations where type = 'friend' and status = 0 and related_to = $1 and user_id = $2",
       [me.id, userId],
     );
-    await sql("insert into relations (related_to, user_id, type, status) values ($1,$2,'friend',1)", [
-      userId,
-      me.id,
-    ]);
+    if (!pending.length) {
+      return NextResponse.redirect(request.headers.get("referer") || new URL("/people", request.url), 303);
+    }
+    await sql("update relations set status = 1 where id = $1", [pending[0].id]);
+    const mine = await sql<{ id: number }>(
+      "select id from relations where type = 'friend' and user_id = $1 and related_to = $2",
+      [me.id, userId],
+    );
+    if (mine.length) {
+      await sql("update relations set status = 1 where id = $1", [mine[0].id]);
+    } else {
+      await sql("insert into relations (related_to, user_id, type, status) values ($1,$2,'friend',1)", [
+        userId,
+        me.id,
+      ]);
+    }
     await sql("update users set friends = friends + 1 where id in ($1,$2)", [me.id, userId]);
     await notify(userId, me.id, "friend", "people", me.id, "accepted your friend request");
   } else if (action === "cancel" || action === "remove") {

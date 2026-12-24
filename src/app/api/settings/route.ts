@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { csrfOk, getSessionUser, hashPassword, passwordIssues, verifyPassword } from "@/lib/auth";
 import { sql } from "@/lib/db";
+import { storeUpload } from "@/lib/media";
 
 export async function POST(request: Request) {
   if (!csrfOk(request)) return NextResponse.json({ error: "csrf" }, { status: 403 });
@@ -55,9 +56,11 @@ export async function POST(request: Request) {
     }
     const pic = f.get("profile_picture") as File | null;
     if (pic && pic.size > 0) {
-      const buf = Buffer.from(await pic.arrayBuffer());
-      const data = `data:${pic.type || "image/jpeg"};base64,${buf.toString("base64")}`;
-      await sql("update users set profile_picture = $1 where id = $2", [data, me.id]);
+      const saved = await storeUpload(pic, "image");
+      if (!saved.ok) {
+        return NextResponse.redirect(new URL(`/settings/overview?e=${saved.error}`, request.url), 303);
+      }
+      await sql("update users set profile_picture = $1 where id = $2", [saved.url, me.id]);
     }
     return NextResponse.redirect(new URL("/settings/overview?ok=1", request.url), 303);
   }

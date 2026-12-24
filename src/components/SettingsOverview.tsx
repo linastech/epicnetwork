@@ -36,7 +36,7 @@ export function SettingsOverview({
       <div className="two-col">
         <div>
           <img src={me.profile_picture} alt="" style={{ width: 120, height: 120, objectFit: "cover" }} />
-          <input type="file" name="profile_picture" accept="image/*" />
+          <input type="file" name="profile_picture" accept="image/jpeg,image/png,image/gif,image/webp" />
           <label>Name</label>
           <div className="row2">
             <input name="first_name" defaultValue={me.first_name} />

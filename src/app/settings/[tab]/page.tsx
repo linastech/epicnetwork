@@ -38,6 +38,8 @@ export default async function SettingsTab({
       {e === "email" && <p className="hint bad">Sorry, this email is already taken</p>}
       {e === "pass" && <p className="hint bad">Password must have 6 letters and 1 number</p>}
       {e === "current" && <p className="hint bad">Current password is incorrect</p>}
+      {e === "type" && <p className="hint bad">That image type is not allowed</p>}
+      {e === "size" && <p className="hint bad">That image is too large</p>}
       {tab === "overview" && (
         <>
           <SettingsOverview me={me} interests={s?.interests || ""} countries={COUNTRIES} />

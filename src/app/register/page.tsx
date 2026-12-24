@@ -21,7 +21,6 @@ export default async function RegisterPage({
   searchParams: Promise<{ e?: string }>;
 }) {
   const { e } = await searchParams;
-  const code = String(Math.floor(1000 + Math.random() * 9000));
   return (
     <div className="split">
       <div className="promo">
@@ -49,7 +48,7 @@ export default async function RegisterPage({
       </div>
       <div>
         {e && <p className="hint bad">{errors[e] || "Please check the form"}</p>}
-        <RegisterForm captcha={code} />
+        <RegisterForm />
       </div>
     </div>
   );
